@@ -1,0 +1,207 @@
+so now we want to talk to python eventually we'll call this writing
+programs but let's just pretend
+this is a language and that we're learning and getting ready to have a
+conversation with python
+so if you just go on your computer and you've installed python 3 this
+also works inside my
+little python shell that's on my website you can just start python 3 up
+and if you type python 3
+it starts up and tells you what version is running and then gives you
+this what's called a 3 chevron
+prompt this is an example of python waiting for instructions and you
+literally can type any python
+instruction here so that's cool we don't know any python yet but i'll
+just type some for you
+x equals one is the first instruction and that creates a variable
+called x and one goes in it
+then i say print open print x and it just prints what's in x which is
+one x equals x plus one
+takes the old version of x and adds one to it and sticks it back into x
+then we add we've modified
+x to be two we print open print x close paren and we get a two and then
+we're done with this
+conversation and so we type exit now i could make mistakes all day long
+in this but i didn't make
+any mistakes so i was interactively talking to python so we're thinking
+of python as having a
+conversation with the python thing it's an interpreter it's a compiler
+it's a piece of
+software that is python but we're going to think of it as just our new
+friend that we're having a
+conversation and if we're going to go to a foreign country called
+python land and we got to speak
+python in python land so what do we need to know we need to know the
+vocabulary what are the words
+that this language uses we know how to construct sentences what goes in
+the beginning in the middle
+and the end of things nouns verbs who knows what and then once we have
+sentences we need to figure
+out how to write a story and the story accomplishes something you can't
+really accomplish too much in
+just a sentence you could think of this as a song as well and so if we
+go back to the story i gave
+you about how to read a file split the file into words and then count
+each word individually and
+get a histogram of all the words this is that story and you see words
+like name input counts
+for print those are the words and then you see sentences which are the
+lines for line in handle
+is a line that has two keywords in it and two variables in it and then
+you have paragraphs
+the paragraphs are accomplishing something so the first part is
+accomplishing getting a file name
+and opening it the second part is computing the the the counts of each
+word and storing it in a
+variable called counts the next part is looking for the largest one and
+the last part is printing
+out the word and the count of the largest word so that is like words
+sentences paragraphs and then
+a whole story so we're going to write python stories so reserve words
+are something that python
+defines for us it's a lot simpler than a english to spanish dictionary
+these are the english to
+python dictionary these are the words that if you type them in python
+they only mean one thing you
+unless they're in quotes and you're printing them so things like await
+you can't have a variable
+named await because await always means await and that has meaning break
+finally lambda with most
+of the time you don't end up mistakenly using these kinds of words but
+if you do i just use the
+word if there by the way which is a python reserved word if you do that
+it's not a reserved word in
+english but it is a reserved word than python if you do it always means
+if it's not if it's if and
+so reserve words are important usually you don't get in too much
+trouble sentences are some
+combination of reserved words reserved characters x equals two x is a
+variable equals is an equals
+operator and two is very as a constant two x equals x plus two says
+read x add two to it and store it
+in x and then print print x says print that out now we can use
+interactive python to do experiments
+and real short two to three line programs to teach ourselves stuff but
+most programs are longer so we
+put them in a file and instead of interactively giving python each
+command we just say go read
+that file and do the stuff in it and it goes through it and sometimes
+it's looping and it goes
+back etc so as a convention we name our files with dot py as the suffix
+to indicate that they
+call they contain python so interactive you type into python one line
+at a time and it responds
+and in a script you use a text editor of some kind to enter a sequence
+of lines into a file
+and then type tell python to execute it so now we're talking about how
+stories are constructed
+they're constructed of paragraphs so like a recipe or installation
+instruction a program is
+a sequence of steps to be done in order some steps are in sequence some
+steps are conditional that
+could be skipped they are either executed or not executed sometimes a
+step or groups of step is to
+be repeated multiple times and sometimes we have a set of steps to
+store that we use over and over
+we call those functions and they come up in chapter four so here in
+chapter one i just kind
+of want to skim through this understand sequence conditional repeated
+and store and reuse so what
+is a set of sequence steps so this is a four-step program x equals two
+is the first step print x is
+the second step which has a side effect of producing an output x equals
+x plus two is another
+step that adds two to the currently stored value of x now we print x as
+the fourth step and that
+prints four as this program is executing it starts at the beginning and
+just goes through one two
+three four those would work the same typed in interactively they would
+get execute the four
+things on the left hand side we have a flow chart that's just sort of
+these little boxes with layers
+coming out you could think of that as like a gps where you're driving
+around the cpu is driving
+around and is where is it going to go next looks really simple you do
+one thing and then you do
+the next thing and the next thing and then when you're done you're done
+now the first thing to
+do here is what's called conditional steps we'll have a whole chapter
+on this but conditional steps
+are steps that seem to be in a sequence but they may or may not execute
+and in python the way we
+indicate this is we have an if which is a keyword if x less than 10
+colon and then we indent the
+conditional code so that print smaller that's the third statement print
+smaller is either going to
+execute or it's not going to execute it will execute if the x less than
+10 evaluates to true
+in this case x is five so it is going to and then the next conditional
+statement is print bigger
+and it will only execute if x is greater than 20 in case this case we
+don't see bigger as output
+it skips right past it it's conditional it may or may not run and at
+the very end we print fini
+and that always comes out and you'll notice there is a convention of
+indenting and de-indenting so
+after if we indent four characters it can be any number but it has to
+be consistent and so that way
+we can indicate which of the steps are conditional and on the left hand
+side you've got a flow chart
+which is just a gps we're going to say x equals five is x less than 10
+if it is you take a left
+turn and then drive through print smaller if it's not you'd go straight
+but then after you print
+smaller you rejoin the highway again so it's like you're driving your
+little car you turn or you
+go straight and so that's what the little diamonds are effects is
+greater than 20 in this case it's
+not so we're just going to go straight and then straight to print fini
+well again we have a whole
+chapter on this we'll get to this now repeated steps so this is where
+computer this is the thing
+that made me fall in love with computers when i was first learning and
+that is if you tell it to do
+something a million times it's going to do it that's the beauty of a
+microprocessor that's a beauty
+of a cpu that if you tell it to go back up and do it again so in this
+case we're going to use the
+while statement and our first statement is n equals five and then we
+say while n is greater than zero
+now this may already be false so if it's false we're going to take a
+left turn get right out
+and go down to print blast off but it's it's true for now so we print
+it out so we print five
+and the indentation works exactly like if statements where we have
+while and then we indent
+and the the looping repeating which is a version of conditional you can
+think of repeated as like
+conditional that keeps going okay and then after print n we have n
+equals n minus one which
+subtracts then we go we go back up to the top of the loop and check is
+n still greater than zero
+and if it is keep on going so we print four subtract it to three go
+back up then we print three
+subtract it to two go back up print two subtract it to one go back up
+print one subtract it to zero
+and now it is no longer greater than zero so we exit the loop and move
+to the print blast off
+and so if we take a look at our little word counting program
+right we have a series of sequential things but we also have some
+repeated things
+and then we have conditional things in this as well
+this is how you count words in a file we see how you read a file name
+and open that file up
+we see how to accumulate histogram counters that something will cover a
+lot that's actually
+chapter 10 or maybe nine and then we have you know how a paragraph
+about how to find the words
+in the list so i just want to tell you that this is a quick overview
+chapter one the first chapter
+in any book like this is not possible to be perfect i kind of have to
+jump ahead and show you where
+we're going this is almost like a table of contents i want you to focus
+on the big picture
+think of sequential conditional repeated and storm repeat will come so
+we got 10 more chapters to
+figure all this out you do not have to figure it out now but i wanted
+to give you sort of a
+high level view of where we're going to go in the next few chapters

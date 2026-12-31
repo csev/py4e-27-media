@@ -17,7 +17,7 @@ extra_description: 'For more materials, auto graders, and more courses, please s
 entries:
   01-Intro/01-Intro-01.m4v:
     logical_key: 01_Intro_01_Intro_01
-    title: '01-Intro-01 (8:01)'
+    title: 'PY 01 01 Why Program? Creating with Code (8:01)'
     title_ai: 'PY 01 01 Why Program? Creating with Code (8:01)'
     tags: programming, code, software, user, computer, instruction, creativity, problem, solution, developer, py4e, py4e-lecture
     size: 509380098
@@ -38,7 +38,7 @@ entries:
       This video introduces the motivation behind programming, explaining how code enables creators to build tools for users. It highlights the role of programmers as intermediaries between users and computers, and demonstrates how code can be used to solve real-world problems, such as counting word frequencies in text.
   01-Intro/01-Intro-02.m4v:
     logical_key: 01_Intro_01_Intro_02
-    title: '01-Intro-02 (7:31)'
+    title: 'PY 01 02 Understanding Hardware and Software Fundamentals (7:31)'
     title_ai: 'PY 01 02 Understanding Hardware and Software Fundamentals (7:31)'
     tags: central processing unit, main memory, machine language, secondary memory, input devices, output devices, hardware, software, computer components, py4e, py4e-lecture
     size: 561401073
@@ -59,7 +59,7 @@ entries:
       This video explores the distinction between software and hardware, explaining how software instructions are executed by hardware components like the central processing unit and main memory. It also covers input/output devices, secondary memory, and the role of machine language in computing.
   01-Intro/01-intro-03.m4v:
     logical_key: 01_Intro_01_intro_03
-    title: '01-intro-03 (6:42)'
+    title: 'PY 01 03 Python as a Precise Language (6:42)'
     title_ai: 'PY 01 03 Python as a Precise Language (6:42)'
     tags: Python, programming, precision, programming language, software, context, syntax, code, programming concepts, py4e, py4e-lecture
     size: 386461969
@@ -78,6 +78,25 @@ entries:
     ai_caption_sha256: 713703ae706c7317b86216730640351a3c99046d7a4c4c018b4529c3d6c4bd37
     description_ai: |
       This video explores the difference between human language and programming languages, emphasizing the precision required in Python. It discusses how AI can assist in writing Python code, but the importance of being precise when using Python. The video also highlights the role of context and the need for accuracy in programming.
+  01-Intro/01-intro-04.m4v:
+    logical_key: 01_Intro_01_intro_04
+    title: 'PY 01 04 Python Basics: Interacting with the Interpreter (11:18)'
+    title_ai: 'PY 01 04 Python Basics: Interacting with the Interpreter (11:18)'
+    tags: python interpreter, variable assignment, print statement, if statement, while loop, sequence, conditional, repetition, function, py4e, py4e-lecture
+    size: 455336942
+    sha256: 86196efb65844a4c75a2bced96aeaad349d5b95cdb0ce44168b8ba6754605ac6
+    duration: 678
+    duration_text: '11:18'
+    added_at: 2026-12-31
+    container_creation: '2026-12-31T20:33:50.000000Z'
+    caption_media_size: 455336942
+    caption_at: 2026-12-31
+    caption_by: whisper
+    caption_source_sha256: 3a731fe21a755688d62789b30ccd558527ac8da0809715d044808120d1cc5ffb
+    whisper_caption_sha256: 3a731fe21a755688d62789b30ccd558527ac8da0809715d044808120d1cc5ffb
+    ai_caption_sha256: 108656911b376576f30d70ba619a62faffbcfca40567eb9e29121e5f66715517
+    description_ai: |
+      This video introduces the Python interpreter, showing how to interact with it through a shell, create variables, and execute simple commands. It covers the basics of Python syntax, including variable assignment, print statements, and basic control structures like if and while loops. The video also outlines the structure of a Python program as a sequence of steps, including conditionals, repetitions, and functions.
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
     youtube_id: null
