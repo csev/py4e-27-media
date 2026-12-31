@@ -1,0 +1,478 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.500
+So now I want to talk to you
+a little bit about hardware.
+
+00:00:03.500 --> 00:00:07.250
+We have software, which is the
+programs that you and I are going to
+
+00:00:07.250 --> 00:00:07.500
+write,
+
+00:00:07.500 --> 00:00:11.790
+and then we have hardware. Hardware
+is the physical thing that actually
+
+00:00:11.790 --> 00:00:14.000
+executes the software.
+
+00:00:14.000 --> 00:00:18.610
+And so we can take a look at sort
+of a cell phone with a top-off by
+
+00:00:18.610 --> 00:00:20.000
+looking at a Raspberry Pi.
+
+00:00:20.000 --> 00:00:25.010
+Interestingly, the Raspberry Pi was
+developed as cell phones started
+
+00:00:25.010 --> 00:00:29.000
+creating more and more
+capable processors,
+
+00:00:29.000 --> 00:00:32.600
+the ARM processor, and this is a
+single board computer, and it's got
+
+00:00:32.600 --> 00:00:35.000
+memory, and it's got
+network connections,
+
+00:00:35.000 --> 00:00:38.900
+it's got places to connect disk space,
+and all this thing. It's a full
+
+00:00:38.900 --> 00:00:41.000
+functioning single board computer.
+
+00:00:41.000 --> 00:00:45.700
+And if we take a look at the
+diagram, the internal diagram of a
+
+00:00:45.700 --> 00:00:47.000
+Raspberry Pi,
+
+00:00:47.000 --> 00:00:52.610
+we would see that inside of it, the
+hardware, is a central processing
+
+00:00:52.610 --> 00:00:54.000
+unit and main memory.
+
+00:00:54.000 --> 00:00:59.300
+And we'll talk about these in a bit.
+The software is what runs inside
+
+00:00:59.300 --> 00:01:02.000
+the combination of the central
+processing unit and main memory,
+
+00:01:02.000 --> 00:01:04.810
+whereas the instructions are stored
+in the memory, but they're executed
+
+00:01:04.810 --> 00:01:06.000
+by the central processing unit.
+
+00:01:06.000 --> 00:01:10.440
+And then within all this, we can
+talk to keyboards and displays and
+
+00:01:10.440 --> 00:01:14.000
+disk drives and networks,
+et cetera, et cetera.
+
+00:01:14.000 --> 00:01:17.680
+So here are kind of the definitions.
+The central processing unit is the
+
+00:01:17.680 --> 00:01:20.000
+thing that actually
+runs the program.
+
+00:01:20.000 --> 00:01:25.240
+It's always wondering to do what
+next. I got one here. So let's take a
+
+00:01:25.240 --> 00:01:26.000
+look.
+
+00:01:26.000 --> 00:01:30.060
+So here is a central processor. It's
+the same one I used 12 years ago
+
+00:01:30.060 --> 00:01:32.000
+when I first recorded this video.
+
+00:01:32.000 --> 00:01:37.130
+I still got the same processor. And
+it's basically the goal of this is
+
+00:01:37.130 --> 00:01:39.000
+there's actual stuff in here
+
+00:01:39.000 --> 00:01:44.000
+that reads the next instruction
+from memory and then executes it.
+
+00:01:44.000 --> 00:01:48.060
+So input devices are like the
+keyboard, the mouse, the touch screen.
+
+00:01:48.060 --> 00:01:51.000
+Output devices are like
+speakers and printers.
+
+00:01:51.000 --> 00:01:55.630
+Main memory, here's the main memory
+from the same era. Main memory is
+
+00:01:55.630 --> 00:01:58.000
+where the programs are stored
+and your data is stored.
+
+00:01:58.000 --> 00:02:01.100
+So if you have a spreadsheet
+and you're doing calculations in
+
+00:02:01.100 --> 00:02:02.000
+spreadsheet,
+
+00:02:02.000 --> 00:02:05.430
+the code to run the spreadsheet
+is in the main memory and the
+
+00:02:05.430 --> 00:02:08.000
+spreadsheet data is
+also in main memory.
+
+00:02:08.000 --> 00:02:14.600
+And then we have secondary memory.
+Oh boy, this is crazy. Let me show
+
+00:02:14.600 --> 00:02:17.000
+you a close up of
+the secondary memory.
+
+00:02:17.000 --> 00:02:24.310
+So here is a disk drive. And you
+don't see this in the old days. This
+
+00:02:24.310 --> 00:02:27.000
+is from before
+probably you were born.
+
+00:02:27.000 --> 00:02:33.720
+But this is a bunch of metal with a
+magnetic covering on it. And these
+
+00:02:33.720 --> 00:02:36.000
+are little heads
+that move in and out.
+
+00:02:36.000 --> 00:02:40.290
+They're kind of broke now. Why is
+it not? But these go in and out and
+
+00:02:40.290 --> 00:02:41.000
+they read data.
+
+00:02:41.000 --> 00:02:46.430
+And so this is like when you store
+a program or a file and turn your
+
+00:02:46.430 --> 00:02:50.000
+computer off, it's stored
+on the magnetic media here.
+
+00:02:50.000 --> 00:02:55.730
+So that is secondary memory. It is
+a disk drive, central processing
+
+00:02:55.730 --> 00:03:01.000
+unit, input devices, output devices,
+main memory and secondary memory.
+
+00:03:01.000 --> 00:03:07.220
+So let's take a little bit more
+details about what the software is. So
+
+00:03:07.220 --> 00:03:10.000
+software is a set of instructions.
+
+00:03:10.000 --> 00:03:13.990
+And I want you to think about yourself
+being inside the main memory of
+
+00:03:13.990 --> 00:03:15.000
+the computer.
+
+00:03:15.000 --> 00:03:20.140
+We're going to shrink you and put
+you in here. So you are in here and
+
+00:03:20.140 --> 00:03:22.000
+you have written down
+your instructions.
+
+00:03:22.000 --> 00:03:29.970
+And every time the CPU asks for a
+new instruction through these little
+
+00:03:29.970 --> 00:03:34.820
+wires, wires somehow connect
+together, you are providing the next
+
+00:03:34.820 --> 00:03:36.000
+instruction.
+
+00:03:36.000 --> 00:03:40.300
+Literally, you are providing the
+next instruction. And in Python, we'd
+
+00:03:40.300 --> 00:03:44.000
+say if x less than three,
+print so and so, et cetera.
+
+00:03:44.000 --> 00:03:48.990
+Now, it's not really running Python.
+It runs a thing called machine
+
+00:03:48.990 --> 00:03:50.000
+language.
+
+00:03:50.000 --> 00:03:54.990
+The CPU, everything that ultimately
+ends up here has to be in machine
+
+00:03:54.990 --> 00:03:56.000
+language.
+
+00:03:56.000 --> 00:03:59.900
+It doesn't matter if you use Python
+or AI or who knows what, eventually
+
+00:03:59.900 --> 00:04:03.000
+what CPUs execute
+is machine language.
+
+00:04:03.000 --> 00:04:08.000
+And it is simple.
+It is a series of zeros and ones.
+
+00:04:08.000 --> 00:04:12.560
+And so it pulls in one instruction,
+decodes the zeros and ones in that
+
+00:04:12.560 --> 00:04:15.000
+one instruction and
+then executes it.
+
+00:04:15.000 --> 00:04:19.020
+Might be load, add, do something
+very simple. Then it goes to the next
+
+00:04:19.020 --> 00:04:22.000
+instruction and then it
+might jump back to the top.
+
+00:04:22.000 --> 00:04:26.290
+So I have a course that maybe will
+take five years for you to get to
+
+00:04:26.290 --> 00:04:29.000
+the point, but it's one
+of my favorite courses.
+
+00:04:29.000 --> 00:04:34.000
+It's kind of the advanced course where
+we talk about how all this works.
+
+00:04:34.000 --> 00:04:41.890
+And so let me show you a few of the
+artifacts from that course. So let's
+
+00:04:41.890 --> 00:04:45.000
+start with the transistor.
+
+00:04:45.000 --> 00:04:48.360
+So the transistor has, if you look,
+it has three little wires. There
+
+00:04:48.360 --> 00:04:50.000
+you go. Three little wires.
+
+00:04:50.000 --> 00:04:55.150
+And this is a solid state switch so
+that data can either go through it
+
+00:04:55.150 --> 00:04:57.000
+or not go through it.
+
+00:04:57.000 --> 00:05:02.350
+And it replaced what we call a tube,
+which was also solid state, but it
+
+00:05:02.350 --> 00:05:04.000
+used a lot of heat.
+
+00:05:04.000 --> 00:05:07.170
+And you can see in the back here,
+these are called Nixie tubes. These
+
+00:05:07.170 --> 00:05:08.000
+are actual real tubes.
+
+00:05:08.000 --> 00:05:13.000
+And this is a, is that a Nixie tube?
+Yeah, this is an actual Nixie tube.
+
+00:05:13.000 --> 00:05:14.000
+I don't know if you
+can see the numbers.
+
+00:05:14.000 --> 00:05:18.550
+I'll try to show you the numbers.
+Yeah, there you go. You can see the
+
+00:05:18.550 --> 00:05:19.000
+numbers.
+
+00:05:19.000 --> 00:05:24.000
+So that's actual Nixie tubes that
+was used for output in the old days.
+
+00:05:24.000 --> 00:05:28.240
+Now what we did, once we made these
+transistors that did switches, we
+
+00:05:28.240 --> 00:05:30.000
+had to put a lot of them on a chip.
+
+00:05:30.000 --> 00:05:35.000
+And so this is a chip. Now modern
+AI chips will basically be this big.
+
+00:05:35.000 --> 00:05:39.380
+But in this old chip, it was a 6502
+and it's about a quarter inch on
+
+00:05:39.380 --> 00:05:40.000
+the side.
+
+00:05:40.000 --> 00:05:44.875
+And each of those little squares
+is a microprocessor, like a 6502
+
+00:05:44.875 --> 00:05:46.000
+microprocessor.
+
+00:05:46.000 --> 00:05:52.170
+And so we would print these and then
+cut them up and then put them in
+
+00:05:52.170 --> 00:05:55.000
+these packages,
+packages kind of like that.
+
+00:05:55.000 --> 00:06:00.958
+So that is a preview of things to
+come. You're not ready for this.
+
+00:06:00.958 --> 00:06:04.000
+You're not ready for
+machine language.
+
+00:06:04.000 --> 00:06:09.210
+But this is something that I think
+it's important for you to know, not
+
+00:06:09.210 --> 00:06:11.000
+necessarily to write
+machine language,
+
+00:06:11.000 --> 00:06:15.290
+but to understand that machine
+language exists and how important it is
+
+00:06:15.290 --> 00:06:19.000
+that one way or another
+using AI or not using AI,
+
+00:06:19.000 --> 00:06:21.990
+that your instructions are distilled
+eventually down to something
+
+00:06:21.990 --> 00:06:27.000
+extremely simple and extremely
+precise that computers can execute
+
+00:06:27.000 --> 00:06:29.000
+extremely fast.
+
+00:06:29.000 --> 00:06:32.000
+I've got a couple of fun videos
+that you might take a look at.
+
+00:06:32.000 --> 00:06:38.070
+Someone took the heat sink off of
+this little CPU, not mine, but it's
+
+00:06:38.070 --> 00:06:42.000
+the same one,
+and you can see it cook itself.
+
+00:06:42.000 --> 00:06:45.750
+And there's some cool videos and
+this video may not be there, but you
+
+00:06:45.750 --> 00:06:49.000
+can find a CPU without heat sink.
+
+00:06:49.000 --> 00:06:53.000
+And then a much better copy of the
+hard disk that I just showed you.
+
+00:06:53.000 --> 00:06:56.000
+You can see that and you can
+see it moving back and forth.
+
+00:06:56.000 --> 00:06:59.260
+And for those of us who are a little
+older before everything with solid
+
+00:06:59.260 --> 00:07:00.000
+state disks,
+
+00:07:00.000 --> 00:07:02.490
+you would start your computer and
+you would hear these noises inside
+
+00:07:02.490 --> 00:07:04.000
+your computer like
+little grunting noises,
+
+00:07:04.000 --> 00:07:07.000
+and that was the heads
+seeking back and forth.
+
+00:07:07.000 --> 00:07:13.120
+So for now, we can delay all of
+your understanding of hardware until
+
+00:07:13.120 --> 00:07:16.000
+later, but understand
+that that's the goal.
+
+00:07:16.000 --> 00:07:20.910
+When you write software, you are
+writing software that will run on
+
+00:07:20.910 --> 00:07:22.000
+hardware.
+
+00:07:30.000 --> 00:07:31.600
+(jazz music)

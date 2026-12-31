@@ -1,0 +1,128 @@
+So now I want to talk to you a little bit about hardware.
+We have software, which is the programs that you and I are going to
+write,
+and then we have hardware. Hardware is the physical thing that actually
+executes the software.
+And so we can take a look at sort of a cell phone with a top-off by
+looking at a Raspberry Pi.
+Interestingly, the Raspberry Pi was developed as cell phones started
+creating more and more capable processors,
+the ARM processor, and this is a single board computer, and it's got
+memory, and it's got network connections,
+it's got places to connect disk space, and all this thing. It's a full
+functioning single board computer.
+And if we take a look at the diagram, the internal diagram of a
+Raspberry Pi,
+we would see that inside of it, the hardware, is a central processing
+unit and main memory.
+And we'll talk about these in a bit. The software is what runs inside
+the combination of the central processing unit and main memory,
+whereas the instructions are stored in the memory, but they're executed
+by the central processing unit.
+And then within all this, we can talk to keyboards and displays and
+disk drives and networks, et cetera, et cetera.
+So here are kind of the definitions. The central processing unit is the
+thing that actually runs the program.
+It's always wondering to do what next. I got one here. So let's take a
+look.
+So here is a central processor. It's the same one I used 12 years ago
+when I first recorded this video.
+I still got the same processor. And it's basically the goal of this is
+there's actual stuff in here
+that reads the next instruction from memory and then executes it.
+So input devices are like the keyboard, the mouse, the touch screen.
+Output devices are like speakers and printers.
+Main memory, here's the main memory from the same era. Main memory is
+where the programs are stored and your data is stored.
+So if you have a spreadsheet and you're doing calculations in
+spreadsheet,
+the code to run the spreadsheet is in the main memory and the
+spreadsheet data is also in main memory.
+And then we have secondary memory. Oh boy, this is crazy. Let me show
+you a close up of the secondary memory.
+So here is a disk drive. And you don't see this in the old days. This
+is from before probably you were born.
+But this is a bunch of metal with a magnetic covering on it. And these
+are little heads that move in and out.
+They're kind of broke now. Why is it not? But these go in and out and
+they read data.
+And so this is like when you store a program or a file and turn your
+computer off, it's stored on the magnetic media here.
+So that is secondary memory. It is a disk drive, central processing
+unit, input devices, output devices, main memory and secondary memory.
+So let's take a little bit more details about what the software is. So
+software is a set of instructions.
+And I want you to think about yourself being inside the main memory of
+the computer.
+We're going to shrink you and put you in here. So you are in here and
+you have written down your instructions.
+And every time the CPU asks for a new instruction through these little
+wires, wires somehow connect together, you are providing the next
+instruction.
+Literally, you are providing the next instruction. And in Python, we'd
+say if x less than three, print so and so, et cetera.
+Now, it's not really running Python. It runs a thing called machine
+language.
+The CPU, everything that ultimately ends up here has to be in machine
+language.
+It doesn't matter if you use Python or AI or who knows what, eventually
+what CPUs execute is machine language.
+And it is simple. It is a series of zeros and ones.
+And so it pulls in one instruction, decodes the zeros and ones in that
+one instruction and then executes it.
+Might be load, add, do something very simple. Then it goes to the next
+instruction and then it might jump back to the top.
+So I have a course that maybe will take five years for you to get to
+the point, but it's one of my favorite courses.
+It's kind of the advanced course where we talk about how all this works.
+And so let me show you a few of the artifacts from that course. So let's
+start with the transistor.
+So the transistor has, if you look, it has three little wires. There
+you go. Three little wires.
+And this is a solid state switch so that data can either go through it
+or not go through it.
+And it replaced what we call a tube, which was also solid state, but it
+used a lot of heat.
+And you can see in the back here, these are called Nixie tubes. These
+are actual real tubes.
+And this is a, is that a Nixie tube? Yeah, this is an actual Nixie tube.
+I don't know if you can see the numbers.
+I'll try to show you the numbers. Yeah, there you go. You can see the
+numbers.
+So that's actual Nixie tubes that was used for output in the old days.
+Now what we did, once we made these transistors that did switches, we
+had to put a lot of them on a chip.
+And so this is a chip. Now modern AI chips will basically be this big.
+But in this old chip, it was a 6502 and it's about a quarter inch on
+the side.
+And each of those little squares is a microprocessor, like a 6502
+microprocessor.
+And so we would print these and then cut them up and then put them in
+these packages, packages kind of like that.
+So that is a preview of things to come. You're not ready for this.
+You're
+not ready for machine language.
+But this is something that I think it's important for you to know, not
+necessarily to write machine language,
+but to understand that machine language exists and how important it is
+that one way or another using AI or not using AI,
+that your instructions are distilled eventually down to something
+extremely simple and extremely precise that computers can execute
+extremely fast.
+I've got a couple of fun videos that you might take a look at.
+Someone took the heat sink off of this little CPU, not mine, but it's
+the same one, and you can see it cook itself.
+And there's some cool videos and this video may not be there, but you
+can find a CPU without heat sink.
+And then a much better copy of the hard disk that I just showed you.
+You can see that and you can see it moving back and forth.
+And for those of us who are a little older before everything with solid
+state disks,
+you would start your computer and you would hear these noises inside
+your computer like little grunting noises,
+and that was the heads seeking back and forth.
+So for now, we can delay all of your understanding of hardware until
+later, but understand that that's the goal.
+When you write software, you are writing software that will run on
+hardware.
+(jazz music)

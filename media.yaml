@@ -36,6 +36,20 @@ entries:
     ai_caption_sha256: ee9631557d8865e33fe1f8245e0d937d268b4e72c5d8f4b7e785fc9ec4475786
     description_ai: |
       This video introduces the motivation behind programming, explaining how code enables creators to build tools for users. It highlights the role of programmers as intermediaries between users and computers, and demonstrates how code can be used to solve real-world problems, such as counting word frequencies in text.
+  01-Intro/01-Intro-02.m4v:
+    logical_key: 01_Intro_01_Intro_02
+    title: '01-Intro-02 (7:31)'
+    size: 561401073
+    sha256: 6720d1da7cf83032dbfd1dda00be3a8ff162bb854bcc7ed5d00076bee05ce0bc
+    duration: 451
+    duration_text: '07:31'
+    added_at: 2026-12-31
+    container_creation: '2026-12-31T16:52:45.000000Z'
+    caption_media_size: 561401073
+    caption_at: 2026-12-31
+    caption_by: whisper
+    caption_source_sha256: 9962cef227b22988f7887c985382ed3c1a89a3d4d30daeea1985227c5804660e
+    whisper_caption_sha256: 9962cef227b22988f7887c985382ed3c1a89a3d4d30daeea1985227c5804660e
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
     youtube_id: null
