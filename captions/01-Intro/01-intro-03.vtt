@@ -1,0 +1,411 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.930
+So now I want to talk to you about
+Python as a language. Not just a
+
+00:00:04.930 --> 00:00:07.020
+programming language,
+but as a language.
+
+00:00:07.020 --> 00:00:11.900
+When you know Python, you are
+communicating with a piece of software
+
+00:00:11.900 --> 00:00:12.840
+called Python.
+
+00:00:12.840 --> 00:00:18.650
+There are really two kinds of languages,
+and in the world of AI, we are
+
+00:00:18.650 --> 00:00:20.160
+learning a lot more.
+
+00:00:20.160 --> 00:00:23.880
+We're encountering human language
+all the time. You can talk to AI in
+
+00:00:23.880 --> 00:00:25.160
+human language.
+
+00:00:25.420 --> 00:00:29.470
+So human language, which used to
+be only between humans, but now you
+
+00:00:29.470 --> 00:00:30.480
+you can talk to AI.
+
+00:00:30.480 --> 00:00:34.710
+Human language is flexible and
+expressive and depends on context, and
+
+00:00:34.710 --> 00:00:36.300
+it's open to interpretation.
+
+00:00:36.300 --> 00:00:39.650
+So you you might hear a sentence and
+it'll depend on what we're talking
+
+00:00:39.650 --> 00:00:41.520
+about. Are we talking
+about race cars?
+
+00:00:41.520 --> 00:00:44.980
+Are we talking about programming or
+are we talking about cooking, right?
+
+00:00:44.980 --> 00:00:48.330
+And so the same sentence, race cars,
+programming, and cooking, can mean
+
+00:00:48.330 --> 00:00:50.040
+different things.
+What's the context?
+
+00:00:50.260 --> 00:00:53.880
+So it's inflexible, but it's
+wonderful. And the reason that human
+
+00:00:53.880 --> 00:00:56.560
+language works is the person
+on the other end of it
+
+00:00:56.560 --> 00:01:01.170
+knows the context. So you're you're
+cooking and you start talking about
+
+00:01:01.170 --> 00:01:02.880
+something. You're like,
+this is about cooking.
+
+00:01:02.880 --> 00:01:06.080
+Now, programming
+languages are precise.
+
+00:01:06.080 --> 00:01:11.440
+They're precise. AI is not precise.
+AI is like a human.
+
+00:01:11.440 --> 00:01:14.790
+It's trying to extract whatever
+crazy meaning within the context of
+
+00:01:14.790 --> 00:01:17.420
+what you're saying,
+but not Python. Python is not.
+
+00:01:17.880 --> 00:01:22.650
+Our context is Python, and your
+job is to be precise. It's very
+
+00:01:22.650 --> 00:01:23.440
+explicit.
+
+00:01:23.440 --> 00:01:27.020
+There's a limited set of instructions,
+and each instruction that you
+
+00:01:27.020 --> 00:01:29.400
+give has one and only one meaning.
+
+00:01:29.400 --> 00:01:34.010
+There's no vagueness to it. Now,
+what's cool is increasingly AI can
+
+00:01:34.010 --> 00:01:35.960
+translate between these two things.
+
+00:01:35.960 --> 00:01:38.560
+You can express what you want in
+
+00:01:38.560 --> 00:01:44.260
+human language and have
+Python write the language.
+
+00:01:45.960 --> 00:01:50.220
+You, when you're using AI to write
+code, you can decide you're going to
+
+00:01:50.220 --> 00:01:52.580
+talk to AI and say, "Hey,
+write some code for me."
+
+00:01:52.580 --> 00:01:58.190
+But when it's said and done, that
+AI is writing Python code. It's not
+
+00:01:58.190 --> 00:02:02.400
+like building new hardware.
+We have Python.
+
+00:02:02.400 --> 00:02:07.240
+Python is what runs our software,
+and that runs the software on the
+
+00:02:07.240 --> 00:02:08.240
+hardware.
+
+00:02:08.240 --> 00:02:13.210
+So the language, the hardware,
+the operating system, those are all
+
+00:02:13.210 --> 00:02:14.960
+things that we have to deal with.
+
+00:02:15.360 --> 00:02:20.630
+Now, you can delegate a lot of
+that to AI. Why is that? Well, it's
+
+00:02:20.630 --> 00:02:22.200
+because AI has read
+
+00:02:22.200 --> 00:02:24.600
+this lecture.
+
+00:02:24.600 --> 00:02:29.370
+It has read the book that I use for
+this lecture, and it has learned
+
+00:02:29.370 --> 00:02:33.360
+Python, and it thinks
+in human language.
+
+00:02:33.360 --> 00:02:41.130
+So you can give, and later in the
+class I'll be doing this, I'll give
+
+00:02:41.130 --> 00:02:43.160
+an extremely confused
+
+00:02:43.960 --> 00:02:47.630
+description of what it is I want.
+But as long as it's accurate, it can
+
+00:02:47.630 --> 00:02:49.420
+be repetitive and confusing.
+
+00:02:49.420 --> 00:02:52.450
+I'm very repetitive, by the way.
+Did I ever mention how repetitive I
+
+00:02:52.450 --> 00:02:53.080
+might be?
+
+00:02:53.080 --> 00:02:57.680
+That's an example of, like, human
+language. You're tired of me saying
+
+00:02:57.680 --> 00:03:01.200
+how repetitive I am,
+but you understand what I'm saying.
+
+00:03:01.200 --> 00:03:05.660
+You, on the other hand, if you want
+to write Python code, you've got to
+
+00:03:05.660 --> 00:03:09.520
+be precise. Python
+expects you to be precise.
+
+00:03:09.520 --> 00:03:13.600
+Why? Because Python, in a software
+that you're going to ultimately
+
+00:03:13.600 --> 00:03:16.040
+build, or you and AI
+are going to build,
+
+00:03:16.040 --> 00:03:19.560
+that Python has a
+precise definition.
+
+00:03:19.560 --> 00:03:24.720
+It is either right or wrong, and if
+it's wrong, you've got to fix it.
+
+00:03:24.720 --> 00:03:29.570
+Because whatever it is, it's going
+to do the instructions that you gave
+
+00:03:29.570 --> 00:03:31.000
+it, right or wrong, on
+
+00:03:31.000 --> 00:03:34.690
+that hardware, and if you're doing
+it right, then you get something
+
+00:03:34.690 --> 00:03:36.640
+done. If you're doing it wrong,
+it blows up or
+
+00:03:36.640 --> 00:03:38.920
+deletes all the files
+on your computer.
+
+00:03:39.280 --> 00:03:46.140
+So, you might ask, like, "Why am
+I teaching you Python with AI?"
+
+00:03:46.140 --> 00:03:52.770
+Well, the problem is, is your
+conversation with AI is going to be a lot
+
+00:03:52.770 --> 00:03:55.720
+more productive if you know Python.
+
+00:03:55.720 --> 00:03:59.080
+Now, you don't have to
+know every bit of Python.
+
+00:03:59.080 --> 00:04:02.520
+You don't have to know every
+single library, or what the third
+
+00:04:02.520 --> 00:04:05.960
+parameter of this, the strip command
+is, blah, blah, blah, blah, blah.
+
+00:04:05.960 --> 00:04:09.480
+No. AI knows it.
+It read all the books, really.
+
+00:04:09.480 --> 00:04:13.860
+But you do need to know that you
+want to use the strip function to
+
+00:04:13.860 --> 00:04:16.880
+remove whitespace,
+and then it'll do it for you.
+
+00:04:16.880 --> 00:04:22.950
+And so, the first part of this class
+is the without AI part, where I'm
+
+00:04:22.950 --> 00:04:25.520
+not going to try to
+teach you too much,
+
+00:04:25.520 --> 00:04:32.000
+but I'm going to try to teach
+you to talk Python, and to do so
+
+00:04:32.480 --> 00:04:37.540
+precisely, so that, when we bring
+AI into that conversation, you can
+
+00:04:37.540 --> 00:04:39.760
+understand what it's accomplishing.
+
+00:04:39.760 --> 00:04:45.170
+And you can use AI to be a more
+productive Python programmer, not use
+
+00:04:45.170 --> 00:04:48.880
+AI as a substitute for you
+knowing how to program Python.
+
+00:04:48.880 --> 00:04:53.680
+So, for now,
+AI will make its appearance later.
+
+00:04:53.680 --> 00:04:58.560
+But for now, I don't want you to
+use AI. I want you to struggle.
+
+00:04:59.080 --> 00:05:03.950
+I want you to struggle in these
+early classes, so that you learn the
+
+00:05:03.950 --> 00:05:05.440
+precision of Python.
+
+00:05:05.440 --> 00:05:09.070
+And then later, you won't be so
+limited, and you'll let AI help you if
+
+00:05:09.070 --> 00:05:10.720
+that's what you want to do.
+
+00:05:10.720 --> 00:05:15.800
+So, as an early learner, we need to
+learn the Python language as if it
+
+00:05:15.800 --> 00:05:19.280
+were a foreign language, as it were,
+you know, I'm speaking English.
+
+00:05:19.280 --> 00:05:24.080
+What about French? You know, what
+about some other language that I don't
+
+00:05:24.080 --> 00:05:25.280
+know Spanish?
+
+00:05:26.000 --> 00:05:30.610
+So, but these languages are precise,
+mostly precise, and Python has an
+
+00:05:30.610 --> 00:05:33.280
+expectation that you
+know its language.
+
+00:05:33.280 --> 00:05:36.400
+When you make a mistake,
+the computer doesn't laugh at you.
+
+00:05:36.400 --> 00:05:40.240
+I can make a mistake with AI, and
+it's funny. I can tell a joke, and it
+
+00:05:40.240 --> 00:05:41.040
+seems to know it.
+
+00:05:41.040 --> 00:05:45.261
+But in Python, it's saying, look,
+we have to have an agreement that
+
+00:05:45.261 --> 00:05:50.320
+you're precise. And if AI is writing
+Python, it can make a mistake too.
+
+00:05:50.560 --> 00:05:55.320
+So, Python expects AI to be precise
+and expects you to be precise, and
+
+00:05:55.320 --> 00:05:57.320
+AI can help you be precise.
+
+00:05:57.320 --> 00:06:01.440
+So, in the long term, we'll have
+tools like AI that write code.
+
+00:06:01.440 --> 00:06:04.800
+Syntax errors happen less often. I
+mean, I've been using AI for a while.
+
+00:06:04.800 --> 00:06:09.160
+I don't run into syntax errors
+because AI writes better Python than I
+
+00:06:09.160 --> 00:06:10.120
+do by hand.
+
+00:06:10.120 --> 00:06:12.910
+But for now, you're going to make
+those mistakes and then you're going
+
+00:06:12.910 --> 00:06:13.880
+to fix those mistakes.
+
+00:06:13.880 --> 00:06:18.480
+And then you will find later that
+tools will make all this easier for
+
+00:06:18.480 --> 00:06:26.240
+you. But it is very important that
+you know Python and you know about
+
+00:06:26.240 --> 00:06:30.920
+precision. And then we use tools
+to help you be more efficient.

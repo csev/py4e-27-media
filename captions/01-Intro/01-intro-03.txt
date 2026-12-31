@@ -1,0 +1,109 @@
+So now I want to talk to you about Python as a language. Not just a
+programming language, but as a language.
+When you know Python, you are communicating with a piece of software
+called Python.
+There are really two kinds of languages, and in the world of AI, we are
+learning a lot more.
+We're encountering human language all the time. You can talk to AI in
+human language.
+So human language, which used to be only between humans, but now you
+you can talk to AI.
+Human language is flexible and expressive and depends on context, and
+it's open to interpretation.
+So you you might hear a sentence and it'll depend on what we're talking
+about. Are we talking about race cars?
+Are we talking about programming or are we talking about cooking, right?
+And so the same sentence, race cars, programming, and cooking, can mean
+different things. What's the context?
+So it's inflexible, but it's wonderful. And the reason that human
+language works is the person on the other end of it
+knows the context. So you're you're cooking and you start talking about
+something. You're like, this is about cooking.
+Now, programming languages are precise.
+They're precise. AI is not precise. AI is like a human.
+It's trying to extract whatever crazy meaning within the context of
+what you're saying, but not Python. Python is not.
+Our context is Python, and your job is to be precise. It's very
+explicit.
+There's a limited set of instructions, and each instruction that you
+give has one and only one meaning.
+There's no vagueness to it. Now, what's cool is increasingly AI can
+translate between these two things.
+You can express what you want in
+human language and have Python write the language.
+You, when you're using AI to write code, you can decide you're going to
+talk to AI and say, "Hey, write some code for me."
+But when it's said and done, that AI is writing Python code. It's not
+like building new hardware. We have Python.
+Python is what runs our software, and that runs the software on the
+hardware.
+So the language, the hardware, the operating system, those are all
+things that we have to deal with.
+Now, you can delegate a lot of that to AI. Why is that? Well, it's
+because AI has read
+this lecture.
+It has read the book that I use for this lecture, and it has learned
+Python, and it thinks in human language.
+So you can give, and later in the class I'll be doing this, I'll give
+an extremely confused
+description of what it is I want. But as long as it's accurate, it can
+be repetitive and confusing.
+I'm very repetitive, by the way. Did I ever mention how repetitive I
+might be?
+That's an example of, like, human language. You're tired of me saying
+how repetitive I am, but you understand what I'm saying.
+You, on the other hand, if you want to write Python code, you've got to
+be precise. Python expects you to be precise.
+Why? Because Python, in a software that you're going to ultimately
+build, or you and AI are going to build,
+that Python has a precise definition.
+It is either right or wrong, and if it's wrong, you've got to fix it.
+Because whatever it is, it's going to do the instructions that you gave
+it, right or wrong, on
+that hardware, and if you're doing it right, then you get something
+done. If you're doing it wrong, it blows up or
+deletes all the files on your computer.
+So, you might ask, like, "Why am I teaching you Python with AI?"
+Well, the problem is, is your conversation with AI is going to be a lot
+more productive if you know Python.
+Now, you don't have to know every bit of Python.
+You don't have to know every single library, or what the third
+parameter of this, the strip command is, blah, blah, blah, blah, blah.
+No. AI knows it. It read all the books, really.
+But you do need to know that you want to use the strip function to
+remove whitespace, and then it'll do it for you.
+And so, the first part of this class is the without AI part, where I'm
+not going to try to teach you too much,
+but I'm going to try to teach you to talk Python, and to do so
+precisely, so that, when we bring AI into that conversation, you can
+understand what it's accomplishing.
+And you can use AI to be a more productive Python programmer, not use
+AI as a substitute for you knowing how to program Python.
+So, for now, AI will make its appearance later.
+But for now, I don't want you to use AI. I want you to struggle.
+I want you to struggle in these early classes, so that you learn the
+precision of Python.
+And then later, you won't be so limited, and you'll let AI help you if
+that's what you want to do.
+So, as an early learner, we need to learn the Python language as if it
+were a foreign language, as it were, you know, I'm speaking English.
+What about French? You know, what about some other language that I don't
+know Spanish?
+So, but these languages are precise, mostly precise, and Python has an
+expectation that you know its language.
+When you make a mistake, the computer doesn't laugh at you.
+I can make a mistake with AI, and it's funny. I can tell a joke, and it
+seems to know it.
+But in Python, it's saying, look, we have to have an agreement that
+you're precise. And if AI is writing Python, it can make a mistake too.
+So, Python expects AI to be precise and expects you to be precise, and
+AI can help you be precise.
+So, in the long term, we'll have tools like AI that write code.
+Syntax errors happen less often. I mean, I've been using AI for a while.
+I don't run into syntax errors because AI writes better Python than I
+do by hand.
+But for now, you're going to make those mistakes and then you're going
+to fix those mistakes.
+And then you will find later that tools will make all this easier for
+you. But it is very important that you know Python and you know about
+precision. And then we use tools to help you be more efficient.
