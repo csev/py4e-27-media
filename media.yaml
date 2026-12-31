@@ -39,6 +39,8 @@ entries:
   01-Intro/01-Intro-02.m4v:
     logical_key: 01_Intro_01_Intro_02
     title: '01-Intro-02 (7:31)'
+    title_ai: 'PY 01 02 Understanding Hardware and Software Fundamentals (7:31)'
+    tags: central processing unit, main memory, machine language, secondary memory, input devices, output devices, hardware, software, computer components, py4e, py4e-lecture
     size: 561401073
     sha256: 6720d1da7cf83032dbfd1dda00be3a8ff162bb854bcc7ed5d00076bee05ce0bc
     duration: 451
@@ -50,6 +52,32 @@ entries:
     caption_by: whisper
     caption_source_sha256: 9962cef227b22988f7887c985382ed3c1a89a3d4d30daeea1985227c5804660e
     whisper_caption_sha256: 9962cef227b22988f7887c985382ed3c1a89a3d4d30daeea1985227c5804660e
+    ollama_caption_sha256: 9962cef227b22988f7887c985382ed3c1a89a3d4d30daeea1985227c5804660e
+    ollama_whisper_sha256: 9962cef227b22988f7887c985382ed3c1a89a3d4d30daeea1985227c5804660e
+    ai_caption_sha256: ff6fcb955ef2ded4b4c968835a50a0352474ebda318603918ffe24af35f19073
+    description_ai: |
+      This video explores the distinction between software and hardware, explaining how software instructions are executed by hardware components like the central processing unit and main memory. It also covers input/output devices, secondary memory, and the role of machine language in computing.
+  01-Intro/01-intro-03.m4v:
+    logical_key: 01_Intro_01_intro_03
+    title: '01-intro-03 (6:42)'
+    title_ai: 'PY 01 03 Python as a Precise Language (6:42)'
+    tags: Python, programming, precision, programming language, software, context, syntax, code, programming concepts, py4e, py4e-lecture
+    size: 386461969
+    sha256: 0da41bed1c804ab959936dfe627c2b607328d3adf227d2a07692df1273431dff
+    duration: 402
+    duration_text: '06:42'
+    added_at: 2026-12-31
+    container_creation: '2026-12-31T17:19:42.000000Z'
+    caption_media_size: 386461969
+    caption_at: 2026-12-31
+    caption_by: ollama
+    caption_source_sha256: 55c486a32bdf146c96d64f0069d4d79242e3dc9cd8e5e92ebbdd6de89c2fb6cb
+    whisper_caption_sha256: 55c486a32bdf146c96d64f0069d4d79242e3dc9cd8e5e92ebbdd6de89c2fb6cb
+    ollama_caption_sha256: 55c486a32bdf146c96d64f0069d4d79242e3dc9cd8e5e92ebbdd6de89c2fb6cb
+    ollama_whisper_sha256: 55c486a32bdf146c96d64f0069d4d79242e3dc9cd8e5e92ebbdd6de89c2fb6cb
+    ai_caption_sha256: 713703ae706c7317b86216730640351a3c99046d7a4c4c018b4529c3d6c4bd37
+    description_ai: |
+      This video explores the difference between human language and programming languages, emphasizing the precision required in Python. It discusses how AI can assist in writing Python code, but the importance of being precise when using Python. The video also highlights the role of context and the need for accuracy in programming.
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
     youtube_id: null
