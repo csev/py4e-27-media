@@ -1,0 +1,376 @@
+course_hint: Python for Everybody, PY4E, Python, Dr. Chuck, Chuck Severance
+caption_cleanup: py4e-caption-prompt.txt
+collection: PY4E27
+course_root: /Users/csev/htdocs/py4e
+media_root: /Users/csev/Desktop/teach/py4e-27-media
+whisper_root: /Users/csev/Desktop/teach/py4e-27-media/whisper
+youtube_dir: null
+youtube_playlist: null
+kaltura_partner_id: null
+kaltura_service_url: null
+kaltura_category_id: null
+kaltura_playlist_id: null
+title_prefix: PY
+title_ordinal_start: 0
+extra_tags: py4e, py4e-lecture
+extra_description: 'For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.'
+entries:
+  01-Intro/01-Intro-Q-EX-hello.mp4:
+    logical_key: 01_Intro_01_Intro_Q_EX_hello
+    youtube_id: null
+    title: 'Python Autograder and Shell Tour (3:38)'
+    title_ai: 'PY 01 05 Python Autograder and Shell Tour (3:38)'
+    tags: Python, autograder, shell, code testing, error handling, programming environment, py4e, py4e-lecture
+    tags_ai: Python, autograder, shell, code execution, interactive environment, programming, course, instructor, error messages, syntax errors, py4e, py4e-lecture
+    size: 17242763
+    sha256: 91d6d4556710a16158e04defa05153fedfc03a5da0caef959175736ed9295fc6
+    md5: fde34aeeb7d05d2993978ba82b07d4d3
+    duration: 218
+    duration_text: '03:38'
+    container_creation: '2016-09-14T11:50:08Z'
+    caption_media_size: 17242763
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 8ae0710958179634c7b9d3187eef9f2c0585b65e49781f52f08477cda00e770e
+    whisper_caption_sha256: 8ae0710958179634c7b9d3187eef9f2c0585b65e49781f52f08477cda00e770e
+    ollama_caption_sha256: 8ae0710958179634c7b9d3187eef9f2c0585b65e49781f52f08477cda00e770e
+    ollama_whisper_sha256: 8ae0710958179634c7b9d3187eef9f2c0585b65e49781f52f08477cda00e770e
+    ai_caption_sha256: 1820d447b055ae4f5e72c4fa21badb824478b835c7e3bed9af50065e669be7bb
+    kaltura_id: null
+    description_ai: |
+      This video provides an overview of the Python autograder and Python Shell environment used in the Python for Everybody course. It explains how assignments are graded, how code is executed, and how the shell allows for interactive Python experimentation.
+    description: |
+      This video provides an overview of the Python autograder and Python Shell environment used in the Python for Everybody course. It explains how to write and test code, handle errors, and submit assignments through the web-based tools and autograder.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  02-Expressions/02-Expressions-Q-EX-02-02.mov:
+    logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
+    youtube_id: null
+    title: 'Worked Exercise: 2.2 (3:25)'
+    title_ai: 'PY 02 03 Python Welcome Program (3:25)'
+    tags: input, print, terminal, file, python, py4e, py4e-lecture
+    tags_ai: input function, welcome message, user interaction, Python syntax, program structure, py4e, py4e-lecture
+    size: 26080854
+    sha256: c4d98a38486f08bec2c50dd189906fcc7286d7fb75107643d6df667441ef11de
+    md5: 3616b02a094d284ee971e11b42c2cf83
+    duration: 205
+    duration_text: '03:25'
+    added_at: 2026-12-19
+    container_creation: '2016-09-13T17:37:57Z'
+    caption_media_size: 26080854
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 1447a584b4bf3fe77712de6cd8c0577a8d25ff703cb82c9164c3feca517562b1
+    whisper_caption_sha256: 1447a584b4bf3fe77712de6cd8c0577a8d25ff703cb82c9164c3feca517562b1
+    ollama_caption_sha256: 1447a584b4bf3fe77712de6cd8c0577a8d25ff703cb82c9164c3feca517562b1
+    ollama_whisper_sha256: 1447a584b4bf3fe77712de6cd8c0577a8d25ff703cb82c9164c3feca517562b1
+    ai_caption_sha256: 15a05d53739f0bfa784b704a00bbb99cbb0394b5d0a3551708fcac624d6ae99c
+    kaltura_id: null
+    description_ai: |
+      This video demonstrates how to write a simple Python program that prompts a user for their name and then welcomes them. The example uses the input() function and focuses on basic syntax and user interaction.
+    description: |
+      This lecture covers exercise 2.2 from the Python for Everybody course, where the student writes a program that prompts for a user's name using the input function and prints a greeting.
+
+      The instructor demonstrates how to develop and test a program in the PythonShell and then paste the program into the autograder for grading.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  02-Expressions/02-Expressions-R-EX-02-03.mov:
+    logical_key: 02_Expressions_02_Expressions_R_EX_02_03
+    youtube_id: null
+    title: 'Exercise 2.3 Walkthrough (11:19)'
+    title_ai: 'PY 02 04 Python for Everybody: Exercise 2.3 Walkthrough (11:19)'
+    tags: input, float, variables, expressions, statements, gross pay, programming, Python, Dr. Chuck, PY4E, py4e-lecture
+    tags_ai: input, float, conversion, gross pay, variables, programming, python, code walkthrough, error checking, user data, py4e, py4e-lecture
+    size: 53077378
+    sha256: 791d4b2fbdc4af7393ff13507eb952f4ac400a72f3950014735e0a0dd19a33d6
+    md5: 0fd9b0e5712bb61f3b36b1c6b8b9af3b
+    duration: 679
+    duration_text: '11:19'
+    added_at: 2026-12-21
+    container_creation: '2026-12-21T13:31:36.000000Z'
+    caption_media_size: 53077378
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: f3d0a530f4e34ddd9cdc5eb3b0505fc63fa5b777fd40e3e20e4ffe1cec00a915
+    whisper_caption_sha256: f3d0a530f4e34ddd9cdc5eb3b0505fc63fa5b777fd40e3e20e4ffe1cec00a915
+    ollama_caption_sha256: f3d0a530f4e34ddd9cdc5eb3b0505fc63fa5b777fd40e3e20e4ffe1cec00a915
+    ollama_whisper_sha256: f3d0a530f4e34ddd9cdc5eb3b0505fc63fa5b777fd40e3e20e4ffe1cec00a915
+    ai_caption_sha256: c967ab79a22a42f9bfe1aa71c0b0738e553ede1ad4547bb3ff1f50fd93d98cbf
+    kaltura_id: null
+    description_ai: |
+      This video walks through Exercise 2.3 of the Python for Everybody course, focusing on reading user input, converting strings to floats, and calculating gross pay. The example uses hours and rate per hour to compute the total pay.
+    description: |
+      This video walks through the solution for Exercise 2.3 in the Python for Everybody course, focusing on prompting the user for hours and rate per hour to calculate gross pay using input and float conversion.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  03-Conditional/03-Conditional-Q-EX-03-01.mov:
+    logical_key: 03_Conditional_03_Conditional_Q_EX_03_01
+    youtube_id: null
+    title: 'Worked Exercise 3.1 (8:26)'
+    title_ai: 'PY 03 03 Python Conditional Execution for Overtime Pay (8:26)'
+    tags: overtime, conditional, floating_point, user_input, py4e, py4e-lecture
+    tags_ai: overtime pay, conditional execution, float conversion, hours calculation, rate calculation, py4e, py4e-lecture
+    size: 51456584
+    sha256: 79a1994a363d797aaccf9b4f7f7d2ee4c8a62d330ed24ce9cfa78e5bc0e2f6b6
+    md5: d5a8120fc4d13008dacc0334ce27394e
+    duration: 506
+    duration_text: '08:26'
+    added_at: 2026-12-21
+    container_creation: '2026-12-21T21:04:32.000000Z'
+    caption_media_size: 51456584
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 2d6c19a8686192f8ef903b2abb7a2703e148f22553c20e22d1e481c399139117
+    whisper_caption_sha256: 2d6c19a8686192f8ef903b2abb7a2703e148f22553c20e22d1e481c399139117
+    ollama_caption_sha256: 2d6c19a8686192f8ef903b2abb7a2703e148f22553c20e22d1e481c399139117
+    ollama_whisper_sha256: 2d6c19a8686192f8ef903b2abb7a2703e148f22553c20e22d1e481c399139117
+    ai_caption_sha256: 64d15d059e7e5d6a2c5d1cf74e6d97832dcf3d7f6d81c2221ec3a5a57c72eef6
+    kaltura_id: null
+    description_ai: |
+      This video explains how to write a Python program that calculates overtime pay based on hours worked, using conditional statements to handle regular and overtime hours.
+    description: |
+      This lecture demonstrates a Python exercise that calculates employee pay with overtime. The program reads user input for hours and rate, converts them to floating-point numbers, and uses a conditional statement to compute pay for hours exceeding 40 at one and a half times the hourly rate.
+
+      The example shows that 10 hours at $10 per hour results in $100, and 50 hours at $10 per hour results in $550. The lecture highlights debugging challenges such as variable naming errors and the importance of removing extra print statements to pass autograder tests.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  03-Conditional/03-Conditional-R-EX-03-02.mov:
+    logical_key: 03_Conditional_03_Conditional_R_EX_03_02
+    youtube_id: null
+    title: 'Worked Exercise 3.2 (4:50)'
+    title_ai: 'PY 03 04 Python Error Handling in Code Walkthrough (4:50)'
+    tags: overtime pay, conditional execution, float conversion, hours rate, Python programming, if statement, exercise 3.1, py4e, programming logic, py4e-lecture
+    tags_ai: try except, error handling, input validation, Python programming, code walkthrough, non-numeric input, exception handling, textbook exercises, PY4E, Python for Everybody, py4e-lecture
+    size: 30988072
+    sha256: ac79a78d6474d34c2c91cd7e44914edaa9da9dbaa3c9c1a39620b2520169d047
+    md5: 09b26b51af34efd446791730fd389b51
+    duration: 290
+    duration_text: '04:50'
+    added_at: 2026-12-21
+    container_creation: '2026-12-21T21:04:32.000000Z'
+    caption_media_size: 30988072
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 9c78e90597f7bca93d94a4671db7fe319dbfd3160ef4799d4f6364b06bf6a386
+    whisper_caption_sha256: 04b652585999e0e222125061cc580bf4339be13baa20a901f24ce43b19fa58e2
+    ollama_caption_sha256: 9c78e90597f7bca93d94a4671db7fe319dbfd3160ef4799d4f6364b06bf6a386
+    ollama_whisper_sha256: 04b652585999e0e222125061cc580bf4339be13baa20a901f24ce43b19fa58e2
+    ai_caption_sha256: ec33b44285642207b8ff77dab49063d73b986334b3677827af20f49247eef60b
+    kaltura_id: null
+    description_ai: |
+      This video demonstrates how to handle non-numeric input in Python programs using try and except blocks, focusing on exercise 3.2 from the Python for Everybody course.
+    description: |
+      This video demonstrates how to handle non-numeric input in a Python program using try and except blocks, focusing on exercise 3.2 from the Python for Everybody course. The video shows how to gracefully exit a program when invalid input is detected.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  04-Functions/04-Functions-Q-EX-04-06.mov:
+    logical_key: 04_Functions_04_Functions_Q_EX_04_06
+    youtube_id: null
+    title: 'Worked Exercise 4.6 (7:13)'
+    title_ai: 'PY 04 03 Python Function for Pay Calculation (7:13)'
+    tags: python, functions, overtime, pay, refactoring, py4e, py4e-lecture
+    tags_ai: compute_pay, function, overtime, hours, rate, input, Python, code, programming, parsons problem, py4e, py4e-lecture
+    size: 53658066
+    sha256: a979c4b1bd69f0feda082b3eb8698ceb90a8780fb93dd66929678c9d28139c30
+    md5: d04755c6ce947f387903b253443b64ac
+    duration: 433
+    duration_text: '07:13'
+    added_at: 2026-12-22
+    container_creation: '2026-12-22T14:40:30.000000Z'
+    caption_media_size: 53658066
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 66587181c02a15879cfa23ea3efdc763315bd3503baffe1e1dc3cba1d5104938
+    whisper_caption_sha256: 66587181c02a15879cfa23ea3efdc763315bd3503baffe1e1dc3cba1d5104938
+    ollama_caption_sha256: 66587181c02a15879cfa23ea3efdc763315bd3503baffe1e1dc3cba1d5104938
+    ollama_whisper_sha256: 66587181c02a15879cfa23ea3efdc763315bd3503baffe1e1dc3cba1d5104938
+    ai_caption_sha256: 0d3f40ebf95001d5352a9894c1ce02161657faf1ab8f35c057316fea43b91f65
+    kaltura_id: null
+    description_ai: |
+      This video demonstrates how to write a Python function called compute_pay to calculate pay with time and a half for overtime. The video includes a walkthrough of the code, explanations of the function structure, and how to handle user input for hours and rate.
+    description: |
+      This lecture demonstrates refactoring an overtime pay calculation exercise from Python programming into a function. The instructor shows how to move the pay computation logic into a function named compute_pay, which takes hours and rate as parameters. The function handles overtime (time and a half for hours over 40) and returns the calculated pay.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  05-Iterations/05-Iterations-Q-EX-05-01.mov:
+    logical_key: 05_Iterations_05_Iterations_Q_EX_05_01
+    youtube_id: null
+    title: 'Worked Exercise: 5.1 (11:18)'
+    title_ai: 'PY 05 05 Python for Everybody: Exercise 5.1 Walkthrough (11:18)'
+    tags: python, input, loop, error, handling, validation, try, except, py4e, py4e-lecture
+    tags_ai: python, try except, integer input, error handling, loop, total count average, exercise 5.1, dr chuck, py4e, py4e-lecture
+    size: 88619316
+    sha256: 7a48c2020c54a20a00bd11bd9a46a4f6885879daf60593c1e05d68e68f08c7bf
+    md5: cffa2094374d5b27f27764e31999ffe5
+    duration: 678
+    duration_text: '11:18'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T13:17:19.000000Z'
+    caption_media_size: 88619316
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: b94a1eac9ba6f97896c5d36880643c1d04281c9d3d0273c4069b4d95ab2c4465
+    whisper_caption_sha256: 0b411c046aa75d979582918ad294a9bd96c597fbe015827e1f3af9148c883c75
+    ollama_caption_sha256: b94a1eac9ba6f97896c5d36880643c1d04281c9d3d0273c4069b4d95ab2c4465
+    ollama_whisper_sha256: 0b411c046aa75d979582918ad294a9bd96c597fbe015827e1f3af9148c883c75
+    ai_caption_sha256: 04d27ea72e4a2271b4401522d7ef17c0522f7bea24a15011faba7b6250f9409f
+    kaltura_id: null
+    description_ai: |
+      This video walkthrough explains how to write a Python program that repeatedly reads integers until the user enters 'done', then calculates the total, count, and average of the entered numbers. The program uses try-except blocks to handle invalid inputs and continues processing the next integers.
+    description: |
+      This lecture demonstrates a worked example from Python for Everybody, Exercise 5.1. The program repeatedly prompts the user for a number until the user enters the word 'done', then prints the total, count, and average of the valid numbers.
+
+      The implementation uses an infinite loop with try/except blocks for input validation. It employs an accumulator pattern to maintain the running total and count, breaks when the input is 'done', and skips invalid inputs using the continue statement.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  06-Strings/06-Strings-Q-EX-06-05.mov:
+    logical_key: 06_Strings_06_Strings_Q_EX_06_05
+    youtube_id: null
+    title: 'Worked Exercise: 6.5 (4:19)'
+    title_ai: 'PY 06 03 Extracting Numbers from Strings in Python (4:19)'
+    tags: string manipulation, find function, string slicing, strip function, floating point conversion, py4e, py4e-lecture
+    tags_ai: find, string slicing, strip, floating point, string manipulation, python programming, code walkthrough, exercise 6.5, chapter 6, py4e, py4e-lecture
+    size: 16595673
+    sha256: d1532b9aafc1a5aa0f2e33f3a5246b1e78d117c93d07ec1e758311b05a6b87b6
+    md5: d9ad56f1cff08bde57c61220033010cd
+    duration: 259
+    duration_text: '04:19'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T13:46:19.000000Z'
+    caption_media_size: 16595673
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: de2b1343a00b3d89fd8e72b12d2db3d90ead4f38686427d5f68c2ec8fc162b80
+    whisper_caption_sha256: de2b1343a00b3d89fd8e72b12d2db3d90ead4f38686427d5f68c2ec8fc162b80
+    ollama_caption_sha256: de2b1343a00b3d89fd8e72b12d2db3d90ead4f38686427d5f68c2ec8fc162b80
+    ollama_whisper_sha256: de2b1343a00b3d89fd8e72b12d2db3d90ead4f38686427d5f68c2ec8fc162b80
+    ai_caption_sha256: 2e04e630bf40627731da6dd830d5b19934897d6a43fcdfc93f738862e6206303
+    kaltura_id: null
+    description_ai: |
+      This video walkthrough explains how to extract a number from a string using Python, focusing on the find, string slicing, and strip functions as required for Exercise 6.5 in Chapter 6 of Python for Everybody. The code is demonstrated step-by-step to convert the extracted value into a floating point number and print it.
+    description: |
+      This video walkthrough explains how to extract a number from a string using Python, focusing on the find, string slicing, and strip functions. The example demonstrates how to locate a colon in a string, slice the text after the colon, remove whitespace, and convert the result to a floating-point number.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  07-Files/07-Files-Q-EX-07-01.mov:
+    logical_key: 07_Files_07_Files_Q_EX_07_01
+    youtube_id: null
+    title: 'Worked Exercise: 7.1 (4:25)'
+    title_ai: 'PY 07 03 Python File Handling and Uppercase Conversion (4:25)'
+    tags: file, open, read, loop, string, uppercase, strip, py4e, py4e-lecture
+    tags_ai: file handling, string manipulation, uppercase conversion, file reading, Python programming, py4e, py4e-lecture
+    size: 46726853
+    sha256: 701f485af4fcf1eb2cab2dc7064fdd6b85fe2136acd0e64dd04de18ea907cf58
+    md5: 8fc5ab453902349ff7653ac995862391
+    duration: 265
+    duration_text: '04:25'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T14:01:46.000000Z'
+    caption_media_size: 46726853
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 24bace222820947b019736a3668235473fe3d5eff386dee8e3566ac99ea88901
+    whisper_caption_sha256: b9a6ffb7f7aa84dace999bdb6d23fc72052f4a6ddb9d288abfcbe1b8fb122525
+    ollama_caption_sha256: 24bace222820947b019736a3668235473fe3d5eff386dee8e3566ac99ea88901
+    ollama_whisper_sha256: b9a6ffb7f7aa84dace999bdb6d23fc72052f4a6ddb9d288abfcbe1b8fb122525
+    ai_caption_sha256: b83b7f37e9ad2777bb4d3fba0ac2fd2902f7670da2b3cb2a1f5ce65d22823833
+    kaltura_id: null
+    description_ai: |
+      This video walks through how to open a file, read its contents line by line, and convert each line to uppercase in Python. It covers the basics of file handling and string manipulation.
+    description: |
+      This lecture demonstrates a Python 3 program that reads a text file and converts each line to uppercase. It covers the basics of file handling, including opening a file with the open function, iterating over lines using a for loop, and stripping newline characters with the strip method.
+
+      The exercise processes the mbox-short.txt file to output each line in uppercase without trailing newlines. This example illustrates common file manipulation techniques in Python.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  08-Lists/08-Lists-Q-EX.mov:
+    logical_key: 08_Lists_08_Lists_Q_EX
+    youtube_id: null
+    title: 'Lists, Files and the Guardian Pattern (12:35)'
+    title_ai: 'PY 08 04 Debugging in Python: Parsing Email Lines (12:35)'
+    tags: python, debugging, guardian, indexerror, shortcircuit, py4e, py4e-lecture
+    tags_ai: debugging, parsing, email, list indexing, guardian pattern, error handling, string splitting, conditional checks, code robustness, list length checks, py4e, py4e-lecture
+    size: 118954400
+    sha256: f2cea2cfaa29c6e6f30c9f4bc86b27f4e3f7f6997a7a0ab09e8661410bbcd78a
+    md5: e869d2aa0493e6b15424795f523e940e
+    duration: 755
+    duration_text: '12:35'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T14:31:15.000000Z'
+    caption_media_size: 118954400
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: bf6ed2b0b4f8a7533f34609a4d9b98b6a167f4799ac3599fcfbf8fd67e868e78
+    whisper_caption_sha256: 734d2d467c89e99d0fa0425bbe802583edbb5ec85d8293f5570f67730dc77819
+    ollama_caption_sha256: bf6ed2b0b4f8a7533f34609a4d9b98b6a167f4799ac3599fcfbf8fd67e868e78
+    ollama_whisper_sha256: 734d2d467c89e99d0fa0425bbe802583edbb5ec85d8293f5570f67730dc77819
+    ai_caption_sha256: 40780b12cf4e88a3523318e46b20856293530b8c8368c64a094d0b03056d0d60
+    kaltura_id: null
+    description_ai: |
+      This video demonstrates debugging techniques in Python, focusing on parsing email lines to extract the day of the week. It covers identifying errors, adding guardian checks, and ensuring robust code handling edge cases like blank lines and insufficient words.
+    description: |
+      This lecture covers debugging a Python program that processes mailbox data to extract the third word from lines beginning with from space. The program fails due to index errors when encountering blank lines, as splitting them produces empty lists.
+
+      The solution uses a guardian pattern to check that a line has at least three words before indexing. This pattern prevents index errors and is implemented using short-circuit evaluation to ensure safe processing of mailbox data.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  09-Dictionaries/09-Dictionaries-Q-EX.m4v:
+    logical_key: 09_Dictionaries_09_Dictionaries_Q_EX
+    youtube_id: null
+    title: 'Counting Word Frequency using a Dictionary (14:06)'
+    title_ai: 'PY 09 04 Python for Everybody: Word Frequency Analysis (14:06)'
+    tags: dictionary, file, string, split, counting, py4e, py4e-lecture
+    tags_ai: word frequency, dictionary, file reading, word counting, data processing, py4e, py4e-lecture
+    size: 133966384
+    sha256: 7eb8482a1ba100bb96928f633d251a257d567dbe930e01886967c909c19107c0
+    md5: f496f80bb80a8aa696e00310fab8d829
+    duration: 846
+    duration_text: '14:06'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T15:50:19.000000Z'
+    caption_media_size: 133966384
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: 7a733149d6fb612de012e04d60aa9465e48dd635feb37862704396dbf1f3cb42
+    whisper_caption_sha256: 2851ea4da8b8ee2f9ff0b88dec356ef19c27eaa649e16cdd8795a41a42867218
+    ollama_caption_sha256: 7a733149d6fb612de012e04d60aa9465e48dd635feb37862704396dbf1f3cb42
+    ollama_whisper_sha256: 2851ea4da8b8ee2f9ff0b88dec356ef19c27eaa649e16cdd8795a41a42867218
+    ai_caption_sha256: cdfa8c3b02a6c0b1eab421328629dec055459b011a6dd05e099bea5a03821243
+    kaltura_id: null
+    description_ai: |
+      This video revisits Chapter 1 of the Python for Everybody course to demonstrate word frequency analysis. It covers reading files, splitting lines into words, counting word occurrences, and finding the most common word using dictionary operations.
+    description: |
+      This video revisits Chapter 1 of the Python for Everybody course, focusing on reading and processing text files to count word frequencies and find the most common word. It demonstrates basic Python syntax, file handling, and dictionary operations.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  10-Tuples/10-Tuples-Q-EX.mov:
+    logical_key: 10_Tuples_10_Tuples_Q_EX
+    youtube_id: null
+    title: 'Sorting a Dictionary Using Tuples (9:49)'
+    title_ai: 'PY 10 03 Tuples and Sorting in Python (9:49)'
+    tags: python, dictionary, tuples, sorting, values, top5, py4e, py4e-lecture
+    tags_ai: tuples, lists, dictionaries, sorting, tuples and lists, dictionary keys, dictionary values, reverse sorting, tuple manipulation, dictionary items, py4e, py4e-lecture
+    size: 93327962
+    sha256: ca6ea83062047b47260164f31c52feb74a5d06b6e467a9b7d0128488327f2e22
+    md5: 992ad71a32dab9f0f52ee07cccb3d145
+    duration: 589
+    duration_text: '09:49'
+    added_at: 2026-12-23
+    container_creation: '2026-12-23T19:00:14.000000Z'
+    caption_media_size: 93327962
+    caption_at: 2026-12-27
+    caption_by: ollama
+    caption_source_sha256: ed14169f2552b5fc91618fdef976253ebadd2c2add85275fc573e7e988063994
+    whisper_caption_sha256: ed14169f2552b5fc91618fdef976253ebadd2c2add85275fc573e7e988063994
+    ollama_caption_sha256: ed14169f2552b5fc91618fdef976253ebadd2c2add85275fc573e7e988063994
+    ollama_whisper_sha256: ed14169f2552b5fc91618fdef976253ebadd2c2add85275fc573e7e988063994
+    ai_caption_sha256: 0238623fb03ab39bb0f5ad1fe44b16541989d331179e95a390d806914c3fcb21
+    kaltura_id: null
+    description_ai: |
+      This video covers the concepts of tuples in Python, focusing on their similarities to lists and how to sort dictionaries by value using tuples. The walkthrough includes examples of creating and sorting tuples to display word frequencies in reverse order.
+    description: |
+      This lecture explains how to sort a Python dictionary by value using tuples to find the top five most frequent words in a text. It begins with a dictionary of word counts and demonstrates the process of creating a list of tuples for sorting.
+
+      The code reverses key-value pairs to form tuples (value, key), sorts the list lexicographically, and extracts the top five words. Tuple comparison rules are described, including how ties are resolved by the key (the word) in alphabetical order.
+
+      For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
