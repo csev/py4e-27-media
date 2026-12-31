@@ -1,0 +1,139 @@
+Hello. Welcome to Python for Everybody. My name is Charles Severance.
+I'm from the University of
+Michigan School of Information, and I'm your instructor for this course.
+So the first thing
+I always like to talk about is motivation. It's just a matter of
+motivation. Why? Why even program?
+Well, we have these things that live in our lives, these computer
+gadgets. And you know,
+without us, they're kind of nothing. They're built to do things for us.
+No matter how simple
+or sophisticated, they're here to sort of serve us. They're waiting for
+us to tell them to do
+something. But to some degree, we need to speak their language in order
+to describe what it is
+that we want to get done. An end user has it easy, or sometimes they
+don't. People have put
+programs into these systems, and we start clicking buttons and things
+work, whether it's in your car
+or on your phone or whatever. But someone had to put all those things
+in there first. And so,
+you know, a software developer had to figure out what you might need.
+Do you need a weather
+forecasting application? Do you need a music playing application? Do
+you need a game? And so
+there are millions and millions of applications. Some are very popular,
+used by many people,
+another just sort of used by one person. And so, you know, the key
+thing is that the reason I want
+you to become a programmer is that you can be a creator of new things
+in computers. So like I said,
+users see the world through the computer of just something. You click a
+button, it doesn't do what
+you want. You get mad, right? And so, but as a programmer, you click
+that button and it didn't
+do things. You're like, why didn't it do something? What's wrong? And
+so the programmers are
+intermediaries in many ways between users and computing capabilities.
+And we use our own tools
+to let us build the tools for our users. Sometimes we write tools for
+lots of users. Sometimes we
+write little helpers to do our own thing. So why be a programmer? Well,
+to get something done. You
+might have some survey data that you need cleaned up or you might work.
+It might be the main job in
+your work, like fix a performance software problem in Sakai or write a
+guest book in your website.
+Who knows what? But what I want you to think about is I want you to
+think about taking yourself from,
+in a sense, outside the computer, just clicking on buttons to moving
+inside the computer and
+producing something that others might use. So we have computer, we have
+hardware and software,
+we had data information and networks. And our job as the programmer is
+to sort of orchestrate all
+that stuff and present it to the user. And we write code. Well, what is
+code? Another word for
+a program. Another word for software. It's basically some instructions
+that we sort of type in or maybe
+with a little AI we get help typing it in. And then we figure something
+out. We figure out what
+we want to do. And then we encode what we want to do in a set of
+instructions. And then we can
+distribute that to somebody else. But for me, the reason that I really
+like programming is I think
+of it as a piece of creative art. It's something that I use my skills,
+just like I'm doing right
+now to produce something for you. For me, this is a very creative
+process. And I'm so happy and so
+pleased that you're consuming this. I wrote a program to help grade
+your Python programs
+for this course, but you're using it and I hope I'm making you happy.
+So it's a source of creative
+output for us. So before we talk about programs for computers, let's
+talk about programs for humans.
+Now, this is a bit dated. This is a dance called the Macarena, you know,
+all that stuff. But you
+can think of you watching someone else do this dance over and over and
+over again. And you could
+think that there are instructions for this thing. And that is while the
+music is playing,
+left hand out and up, right hand out and up, flip left hand, flip right
+hand. I haven't done this
+in a long time, but I have some instructions you'll notice. Left hand
+to right shoulder,
+right hand to left shoulder, left hand to back ahead, right hand. So
+you see all this stuff. Now,
+this has a syntax error in it. There are mistakes in this and I'm going
+to pause for a second. I'll
+just kind of left hand to right hip, right hand to left. Oh, like this.
+Left hand on left bottom,
+right hand, wiggle, wiggle, wiggle. But you're supposed to be looking
+for the errors in this,
+right? I'm wiggling and then I do like do, do, do, do. Have you found
+the errors yet?
+If you haven't, it doesn't surprise me because the mistakes in this are
+very subtle
+and the problem with humans and human intelligence is that we fix
+errors without even noticing that
+we're doing it. So now let me show you the errors. So in like the
+eighth line, it says right hand to
+back of head. Whoops. Left hand to right, hit. That should be hip, hit.
+So we got three syntax errors
+that a program or software that was literally interpreting exactly what
+we said ham, where do
+I got a ham? Okay. So we have to fix the errors in these human programs.
+Right hand to back of head,
+left hand to right hip, right hand to left hip, and so on and so on. So
+now I want you to think
+about how we would solve a simple problem in Python. So I'm going to
+show you some words
+and then ask you a question. What I want you to know is that when you
+look at the words on
+the screen right now and tell me how many times the word the appears in
+this sentence. Keep looking.
+One, two, whoops. There it went. Oh, here it comes. Here it comes. The
+one, two, three, four,
+five-ish, six-ish, seven-ish. Is that what I got? So that's hard for
+you to do. This is not something
+you enjoy doing. You might like painting, or you might like decorating,
+or you might like pottery,
+or you might like race car driving. I don't know, but looking at those
+is no good. So I can give you
+this as a small gift to you. Here is about 15 lines of code in Python.
+You don't need to
+understand what that is, but this is a piece of software that will let
+you count the words in a
+file of text. So if I run Python words.py and give it the file of clown
+data that I just gave you,
+it will tell you the most common word is the and seven, and it will do
+so patiently and
+without complaint, and it will do it precisely and perfectly. And then
+you can give it any file,
+and it will find the most common word in that file. You could give a
+file with a million words,
+and it'll still dutifully go and find the most common one. Now, don't
+try to look at this too
+much. We will talk about this later. But up next, we're going to talk
+about the underlying hardware
+that makes it so that computer programs can run.

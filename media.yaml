@@ -15,6 +15,25 @@ title_ordinal_start: 0
 extra_tags: py4e, py4e-lecture
 extra_description: 'For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.'
 entries:
+  01-Intro/01-Intro-01.m4v:
+    logical_key: 01_Intro_01_Intro_01
+    title: '01-Intro-01 (8:01)'
+    title_ai: 'PY 01 01 Why Program? Creating with Code (8:01)'
+    tags: programming, code, software, user, computer, instruction, creativity, problem, solution, developer, py4e, py4e-lecture
+    size: 508617982
+    sha256: d1453aa34b0cc240e99a49702c7ae867f973bd8a2644d7e23fc49d89b6bb9a36
+    duration: 481
+    duration_text: '08:01'
+    added_at: 2026-12-30
+    container_creation: '2026-12-31T04:31:00.000000Z'
+    caption_media_size: 508617982
+    caption_at: 2026-12-30
+    caption_by: whisper
+    caption_source_sha256: 236f54fe92a9dd802eaf458d78e6b8ba4108ac0f8ebc8f39298b4892f807fd6d
+    whisper_caption_sha256: 236f54fe92a9dd802eaf458d78e6b8ba4108ac0f8ebc8f39298b4892f807fd6d
+    ai_caption_sha256: ee9631557d8865e33fe1f8245e0d937d268b4e72c5d8f4b7e785fc9ec4475786
+    description_ai: |
+      This video introduces the motivation behind programming, explaining how code enables creators to build tools for users. It highlights the role of programmers as intermediaries between users and computers, and demonstrates how code can be used to solve real-world problems, such as counting word frequencies in text.
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
     youtube_id: null
