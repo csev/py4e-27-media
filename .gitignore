@@ -31,3 +31,6 @@ kaltura-upload/
 *.whisper-temp.wav
 *.log
 .DS_Store
+
+# QA failure screenshots and logs
+qa-results/

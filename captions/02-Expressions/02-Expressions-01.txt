@@ -1,0 +1,147 @@
+Hello, and welcome to chapter 2. We're going to talk about variables,
+expressions, and statements.
+Kind of like the vocabulary of our Python programming language that
+we're going to speak all the time when we're in Python land.
+So, constants are the basic thing. And they're fixed values. We just
+call them constants because they're not a variable like x.
+They're a fixed value like a number, or a letter, or a string. And
+they're called constants because their value doesn't change.
+Like numeric constants are as you'd expect. 1, 2, 3 is the integer, 123.
+98.6 is the floating point number, 98.6.
+And if we want to use a string, we can either use single quotes or
+double quotes, as in single quote, hello, space, world, single quote.
+So that's pretty straightforward. I've already mentioned reserved words.
+And so we're about to define variables. And so now you know you can't
+make a variable named else. You can't make a variable named try.
+And so there might be a few of these that you might inadvertently run
+into. You just got to not use them.
+And so there'll be other situations, like if you import a library, you
+can create a pseudo variable that you can't reuse as a variable because
+it's actually a variable with code in it.
+But reserved words, you cannot use them as variables. Whenever it sees
+global, it knows that that is something that has meaning in Python land
+and not something you get to define.
+Other than that, you get to name variables. Variables are where the
+work gets done.
+They're a place in memory where you can store data and retrieve the
+data with a variable name. It's really a space in memory with a label
+on it.
+You can think of it like as a simple drawer with a label like a post-it
+note. X is containing 12.2 and Y is containing 14.
+So X equals 12.2, sticks 12.2 into the little drawer named X and Y
+equals 14, sticks 14 into the little drawer named Y.
+And so this is how they work. And you can also then replace them.
+And this is a little confusing for someone who's got a lot of math
+skills because if you say, you know, X equals this in like an algebra
+class, it stays that for the duration of it.
+But here we can change it. So if you say X equals 12.2, X contains 12.2
+and then Y equals 14.
+By the way, it's implicit that Y equals 14. If Y didn't exist, it
+creates it and then stores 14 in it.
+And then X equals 100. Well, that replaces the 12.2 with 100. So these
+have a time dimension to them.
+So the, you know, in early time X was 12.2 and in the later time X was
+100. This is important because you can update variables.
+So in terms of variable names, there are some rules. First off, it can't
+be a reserved word. It must start with a letter or an underscore.
+It must have letters, numbers and underscores and nothing else. And
+case matters.
+So like spam, eggs, spam 23 and underscore speed are four examples that
+kind of show the rules.
+And you can't say 23 spam, you can't say pound sign sign and you can't
+say var dot one two.
+And so because of dot, it turns out to be an operator. But and so that
+that's the rules and case matters.
+So lower case spam and capital S-P-A-M and all uppercase spam are
+different variables.
+Now, it's not a good idea for you as a programmer to take advantage of
+this and write very hard to understand code by using case to make
+different variables.
+You could write a puzzle and that's interesting. I sometimes make
+puzzle exams.
+I could make a puzzle where I have case matter. That was that's mean.
+So I won't. A case does matter, but you shouldn't use it regularly.
+Now, you have a lot of choice when you make a variable. You get to
+choose what the name is.
+Sometimes we use a variable name X. X is a classic. It comes from
+algebra.
+So you'll see all my examples say X equals, you know, whatever. And
+that's that's because I picked a variable named named X.
+X is not special. It just turns out it's in our minds. It's
+distinguished.
+Now, what you really want to do is you want to name your variables to
+help you remember what's in them.
+And we call this mnemonic variable names. And this can confuse
+beginning students,
+because when I name a variable really well to a regular programmer,
+that's like, thank you for telling me what's in there.
+Whereas students look at it and say, hmm, that's pay. Does Python know
+the concept of payroll?
+And the answer is no. I just chose a variable that for humans, Python
+doesn't care as long as it matches.
+Python doesn't care. And so people will think pizza is just part of
+Python. And the answer is no. Pizza is just a variable name.
+Here's a good example of some code. It's four lines of code and it's
+got two variables, three variables, actually.
+And they're perfectly legitimate variables. X1, Q3, Z9, A, H, D and X1,
+Q3, Z9, A, F, D.
+And then we set that to two variables. Then we multiply those two
+together and we put them in a another variable called X1, Q3,
+P9, A, F, D. And then we print that last one out. So there are three
+variables. Now, can you figure out what the heck this code is doing?
+And the answer is I artificially made it painful because I just chose
+really bad variable names and they're really similar.
+Yeah, they're really similar. Oh, they're different in different places.
+So the second and third one, Z and the P are different.
+I would have to look at it myself to make sure there were actually
+three variable names.
+You say, OK, let's let's shorten these up. A equals 35, B equals 12.5,
+C equals A times B and print C.
+Now, it's very clear in this example that we can see the flow.
+We can see the first two variables are defined. The third variable C is
+a product of the first two variables and we print C.
+So we see this is really much easier than the first, because now you
+can just grok that, you know, C equals A times B.
+Oh, yeah. And then print C. But think of it this way. Hours equals 35,
+rate equals 12.5, pay equals hours times rate, print pay.
+Now, you know exactly what I mean by this code.
+But like I said, beginning students often get confused when I come up
+with these best variable names because you think, is pay in Python?
+And if I'm computing pay, do I have to name it pay? And the answer is
+no, you just have to pick a variable and be consistent.
+And we tend to use the most mnemonic names. So you'll notice when I'm
+giving you code examples in the beginning of this class that.
+Sometimes I give you good variables and sometimes I give you extremely
+bad variables just to emphasize in the few chapters.
+That the name of a variable is an arbitrary choice that we as
+programmers get to choose.
+So sentences are lines, right? So each Python line does something.
+And so this X equals two is an assignment statement. X is a variable,
+equals is an operator and two is a constant.
+X equals X plus two. Well, on the on the right side of this, there's an
+expression called X plus two,
+which is evaluated and it pulls out the old value of X, adds two to it
+and then takes the four and sticks it back into X.
+But that's like a line print, the print function with the parameter X
+as a side effect of printing it out.
+And you see comments, the beauty of comments is anything after the hash
+hash, the pound sign, the hash, we'll call it hash, I guess.
+Anything after that is just ignored from a Python's perspective.
+So now assignment statements have a way. And again, I mentioned people
+who have algebra get a little confused when they say X equals X plus
+one.
+That's kind of that doesn't work in algebra. But we can do it in Python.
+We can say X equals three point nine times X times open print one minus
+X close print.
+And the key thing is, is the right hand side is fully evaluated before
+the left hand side is accomplished.
+So if we take a look at this, you can think of it as before it runs the
+assignment statement, it pulls out the old value of X zero point six.
+And then begins to compute the computation with the zero point six.
+So it's like one minus six is zero point four and zero point six.
+And it does the multiplication and then it computes zero point nine
+three six as the result of the right hand side of this expression.
+And then it stores the nine three zero point nine three six in the
+variable X, in a sense, overriding it.
+So up next, we're going to talk more about how expressions work and get
+in some more details of operators and other aspects of Python.

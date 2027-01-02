@@ -26,15 +26,17 @@ entries:
     duration_text: '08:01'
     added_at: 2026-12-31
     container_creation: '2026-12-31T05:07:30.000000Z'
-    caption_media_size: 508617982
-    caption_at: 2026-12-30
-    caption_by: whisper
+    caption_media_size: 509380098
+    caption_at: 2027-01-02
+    caption_by: ollama
     caption_source_sha256: 236f54fe92a9dd802eaf458d78e6b8ba4108ac0f8ebc8f39298b4892f807fd6d
     whisper_caption_sha256: 236f54fe92a9dd802eaf458d78e6b8ba4108ac0f8ebc8f39298b4892f807fd6d
     ollama_caption_sha256: 236f54fe92a9dd802eaf458d78e6b8ba4108ac0f8ebc8f39298b4892f807fd6d
     ollama_whisper_sha256: 236f54fe92a9dd802eaf458d78e6b8ba4108ac0f8ebc8f39298b4892f807fd6d
     ai_caption_sha256: ee9631557d8865e33fe1f8245e0d937d268b4e72c5d8f4b7e785fc9ec4475786
     description_ai: |
+      This video introduces the motivation behind programming, explaining how code enables creators to build tools for users. It highlights the role of programmers as intermediaries between users and computers, and demonstrates how code can be used to solve real-world problems, such as counting word frequencies in text.
+    description: |
       This video introduces the motivation behind programming, explaining how code enables creators to build tools for users. It highlights the role of programmers as intermediaries between users and computers, and demonstrates how code can be used to solve real-world problems, such as counting word frequencies in text.
   01-Intro/01-Intro-02.m4v:
     logical_key: 01_Intro_01_Intro_02
@@ -57,6 +59,8 @@ entries:
     ai_caption_sha256: ff6fcb955ef2ded4b4c968835a50a0352474ebda318603918ffe24af35f19073
     description_ai: |
       This video explores the distinction between software and hardware, explaining how software instructions are executed by hardware components like the central processing unit and main memory. It also covers input/output devices, secondary memory, and the role of machine language in computing.
+    description: |
+      This video explores the distinction between software and hardware, explaining how software instructions are executed by hardware components like the central processing unit and main memory. It also covers input/output devices, secondary memory, and the role of machine language in computing.
   01-Intro/01-intro-03.m4v:
     logical_key: 01_Intro_01_intro_03
     title: 'PY 01 03 Python as a Precise Language (6:42)'
@@ -78,6 +82,8 @@ entries:
     ai_caption_sha256: 713703ae706c7317b86216730640351a3c99046d7a4c4c018b4529c3d6c4bd37
     description_ai: |
       This video explores the difference between human language and programming languages, emphasizing the precision required in Python. It discusses how AI can assist in writing Python code, but the importance of being precise when using Python. The video also highlights the role of context and the need for accuracy in programming.
+    description: |
+      This video explores the difference between human language and programming languages, emphasizing the precision required in Python. It discusses how AI can assist in writing Python code, but the importance of being precise when using Python. The video also highlights the role of context and the need for accuracy in programming.
   01-Intro/01-intro-04.m4v:
     logical_key: 01_Intro_01_intro_04
     title: 'PY 01 04 Python Basics: Interacting with the Interpreter (11:18)'
@@ -96,6 +102,8 @@ entries:
     whisper_caption_sha256: 3a731fe21a755688d62789b30ccd558527ac8da0809715d044808120d1cc5ffb
     ai_caption_sha256: 108656911b376576f30d70ba619a62faffbcfca40567eb9e29121e5f66715517
     description_ai: |
+      This video introduces the Python interpreter, showing how to interact with it through a shell, create variables, and execute simple commands. It covers the basics of Python syntax, including variable assignment, print statements, and basic control structures like if and while loops. The video also outlines the structure of a Python program as a sequence of steps, including conditionals, repetitions, and functions.
+    description: |
       This video introduces the Python interpreter, showing how to interact with it through a shell, create variables, and execute simple commands. It covers the basics of Python syntax, including variable assignment, print statements, and basic control structures like if and while loops. The video also outlines the structure of a Python program as a sequence of steps, including conditionals, repetitions, and functions.
   01-Intro/01-Intro-Q-EX-hello.mp4:
     logical_key: 01_Intro_01_Intro_Q_EX_hello
@@ -125,6 +133,27 @@ entries:
       This video provides an overview of the Python autograder and Python Shell environment used in the Python for Everybody course. It explains how to write and test code, handle errors, and submit assignments through the web-based tools and autograder.
 
       For more materials, auto graders, and more courses, please see https://www.py4e.com and https://www.masterprogrammer.com.
+  02-Expressions/02-Expressions-01.m4v:
+    logical_key: 02_Expressions_02_Expressions_01
+    title: 'PY 02 01 Python Variables, Expressions, and Statements (9:56)'
+    title_ai: 'PY 02 01 Python Variables, Expressions, and Statements (9:56)'
+    tags: variables, expressions, statements, constants, reserved words, variable naming, Python programming, programming basics, code readability, py4e, py4e-lecture
+    size: 364037387
+    sha256: a2a3d73a6d9c86e7e502c239f452158979d19283e0d8101633baadf3690d05e9
+    duration: 596
+    duration_text: '09:56'
+    added_at: 2027-01-02
+    container_creation: '2027-01-02T17:14:15.000000Z'
+    caption_media_size: 364037387
+    caption_at: 2027-01-02
+    caption_by: whisper
+    caption_source_sha256: 06b005f19799a633d4d018a9430c3cbd575d31efa7228221556ba2589b628232
+    whisper_caption_sha256: 06b005f19799a633d4d018a9430c3cbd575d31efa7228221556ba2589b628232
+    ai_caption_sha256: 7f0656ae50a8be31ace78b20bbb916fb1dd98c0d69d23217549bea3d603e8fc1
+    description_ai: |
+      This video introduces the basics of Python programming, focusing on variables, expressions, and statements. It explains how constants work, the difference between constants and variables, how to name variables, and the importance of variable names in code readability. The video also covers how Python evaluates expressions and the role of reserved words in the language.
+    description: |
+      This video introduces the basics of Python programming, focusing on variables, expressions, and statements. It explains how constants work, the difference between constants and variables, how to name variables, and the importance of variable names in code readability. The video also covers how Python evaluates expressions and the role of reserved words in the language.
   02-Expressions/02-Expressions-Q-EX-02-02.mov:
     logical_key: 02_Expressions_02_Expressions_Q_EX_02_02
     youtube_id: null

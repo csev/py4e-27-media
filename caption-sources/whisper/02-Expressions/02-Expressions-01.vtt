@@ -1,0 +1,564 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.630
+Hello, and welcome to chapter 2.
+We're going to talk about variables,
+
+00:00:03.630 --> 00:00:05.680
+expressions, and statements.
+
+00:00:05.680 --> 00:00:10.072
+Kind of like the vocabulary of our
+Python programming language that
+
+00:00:10.072 --> 00:00:10.400
+we're
+
+00:00:10.400 --> 00:00:14.840
+going to speak all the time
+when we're in Python land.
+
+00:00:14.840 --> 00:00:21.220
+So, constants are the basic thing.
+And they're fixed values. We just
+
+00:00:21.220 --> 00:00:24.520
+call them constants because
+they're not a variable like x.
+
+00:00:24.520 --> 00:00:27.539
+They're a fixed value like a number,
+or a letter, or a string. And
+
+00:00:27.539 --> 00:00:27.860
+they're
+
+00:00:27.860 --> 00:00:30.520
+called constants because
+their value doesn't change.
+
+00:00:30.520 --> 00:00:36.300
+Like numeric constants are as you'd
+expect. 1, 2, 3 is the integer, 123.
+
+00:00:36.300 --> 00:00:39.520
+98.6 is the floating
+point number, 98.6.
+
+00:00:39.520 --> 00:00:42.830
+And if we want to use a string,
+we can either use single quotes or
+
+00:00:42.830 --> 00:00:48.000
+double quotes, as in single quote,
+hello, space, world, single quote.
+
+00:00:48.000 --> 00:00:51.920
+So that's pretty straightforward.
+I've already mentioned reserved words.
+
+00:00:51.920 --> 00:00:56.170
+And so we're about to define variables.
+And so now you know you can't
+
+00:00:56.170 --> 00:01:01.280
+make a variable named else.
+You can't make a variable named try.
+
+00:01:01.280 --> 00:01:04.130
+And so there might be a few of these
+that you might inadvertently run
+
+00:01:04.130 --> 00:01:07.120
+into. You just got to not use them.
+
+00:01:07.120 --> 00:01:10.810
+And so there'll be other situations,
+like if you import a library, you
+
+00:01:10.810 --> 00:01:14.600
+can create a pseudo variable that
+you can't reuse as a variable because
+
+00:01:14.600 --> 00:01:17.640
+it's actually a variable
+with code in it.
+
+00:01:17.640 --> 00:01:21.840
+But reserved words, you cannot use
+them as variables. Whenever it sees
+
+00:01:21.840 --> 00:01:27.810
+global, it knows that that is something
+that has meaning in Python land
+
+00:01:27.810 --> 00:01:31.000
+and not something you get to define.
+
+00:01:31.000 --> 00:01:34.620
+Other than that, you get to name
+variables. Variables are where the
+
+00:01:34.620 --> 00:01:35.400
+work gets done.
+
+00:01:35.400 --> 00:01:39.030
+They're a place in memory where
+you can store data and retrieve the
+
+00:01:39.030 --> 00:01:43.940
+data with a variable name. It's
+really a space in memory with a label
+
+00:01:43.940 --> 00:01:44.560
+on it.
+
+00:01:44.560 --> 00:01:48.180
+You can think of it like as a simple
+drawer with a label like a post-it
+
+00:01:48.180 --> 00:01:52.400
+note. X is containing 12.2
+and Y is containing 14.
+
+00:01:52.400 --> 00:01:57.600
+So X equals 12.2, sticks 12.2 into
+the little drawer named X and Y
+
+00:01:57.600 --> 00:02:01.720
+equals 14, sticks 14 into
+the little drawer named Y.
+
+00:02:01.720 --> 00:02:08.520
+And so this is how they work.
+And you can also then replace them.
+
+00:02:08.520 --> 00:02:13.450
+And this is a little confusing for
+someone who's got a lot of math
+
+00:02:13.450 --> 00:02:18.000
+skills because if you say, you know,
+X equals this in like an algebra
+
+00:02:18.000 --> 00:02:20.520
+class, it stays that
+for the duration of it.
+
+00:02:20.520 --> 00:02:28.480
+But here we can change it. So if you
+say X equals 12.2, X contains 12.2
+
+00:02:28.480 --> 00:02:30.600
+and then Y equals 14.
+
+00:02:30.600 --> 00:02:33.960
+By the way, it's implicit that Y
+equals 14. If Y didn't exist, it
+
+00:02:33.960 --> 00:02:36.560
+creates it and then stores 14 in it.
+
+00:02:36.560 --> 00:02:43.550
+And then X equals 100. Well, that
+replaces the 12.2 with 100. So these
+
+00:02:43.550 --> 00:02:47.080
+have a time dimension to them.
+
+00:02:47.080 --> 00:02:51.840
+So the, you know, in early time X
+was 12.2 and in the later time X was
+
+00:02:51.840 --> 00:02:57.680
+100. This is important because
+you can update variables.
+
+00:02:57.680 --> 00:03:00.990
+So in terms of variable names, there
+are some rules. First off, it can't
+
+00:03:00.990 --> 00:03:05.320
+be a reserved word. It must start
+with a letter or an underscore.
+
+00:03:05.320 --> 00:03:09.090
+It must have letters, numbers and
+underscores and nothing else. And
+
+00:03:09.090 --> 00:03:11.200
+case matters.
+
+00:03:11.200 --> 00:03:15.900
+So like spam, eggs, spam 23 and
+underscore speed are four examples that
+
+00:03:15.900 --> 00:03:17.280
+kind of show the rules.
+
+00:03:17.280 --> 00:03:21.830
+And you can't say 23 spam, you can't
+say pound sign sign and you can't
+
+00:03:21.830 --> 00:03:23.120
+say var dot one two.
+
+00:03:23.120 --> 00:03:27.320
+And so because of dot, it turns out
+to be an operator. But and so that
+
+00:03:27.320 --> 00:03:30.120
+that's the rules and case matters.
+
+00:03:30.120 --> 00:03:34.770
+So lower case spam and capital
+S-P-A-M and all uppercase spam are
+
+00:03:34.770 --> 00:03:36.720
+different variables.
+
+00:03:36.720 --> 00:03:39.840
+Now, it's not a good idea for you
+as a programmer to take advantage of
+
+00:03:39.840 --> 00:03:46.200
+this and write very hard to
+understand code by using case to make
+
+00:03:46.200 --> 00:03:47.080
+different variables.
+
+00:03:47.080 --> 00:03:50.760
+You could write a puzzle and that's
+interesting. I sometimes make
+
+00:03:50.760 --> 00:03:51.600
+puzzle exams.
+
+00:03:51.600 --> 00:03:56.660
+I could make a puzzle where I have
+case matter. That was that's mean.
+
+00:03:56.660 --> 00:04:03.680
+So I won't. A case does matter,
+but you shouldn't use it regularly.
+
+00:04:03.680 --> 00:04:09.490
+Now, you have a lot of choice when
+you make a variable. You get to
+
+00:04:09.490 --> 00:04:11.840
+choose what the name is.
+
+00:04:11.840 --> 00:04:17.130
+Sometimes we use a variable name X.
+X is a classic. It comes from
+
+00:04:17.130 --> 00:04:17.680
+algebra.
+
+00:04:17.680 --> 00:04:21.050
+So you'll see all my examples say
+X equals, you know, whatever. And
+
+00:04:21.050 --> 00:04:24.080
+that's that's because I picked
+a variable named named X.
+
+00:04:24.080 --> 00:04:29.000
+X is not special. It just turns
+out it's in our minds. It's
+
+00:04:29.000 --> 00:04:30.560
+distinguished.
+
+00:04:30.560 --> 00:04:35.480
+Now, what you really want to do is
+you want to name your variables to
+
+00:04:35.480 --> 00:04:38.280
+help you remember what's in them.
+
+00:04:38.280 --> 00:04:42.180
+And we call this mnemonic variable
+names. And this can confuse
+
+00:04:42.180 --> 00:04:43.040
+beginning students,
+
+00:04:43.040 --> 00:04:48.400
+because when I name a variable
+really well to a regular programmer,
+
+00:04:48.400 --> 00:04:51.160
+that's like, thank you for
+telling me what's in there.
+
+00:04:51.160 --> 00:04:56.320
+Whereas students look at it and say,
+hmm, that's pay. Does Python know
+
+00:04:56.320 --> 00:04:57.840
+the concept of payroll?
+
+00:04:57.840 --> 00:05:03.040
+And the answer is no. I just chose
+a variable that for humans, Python
+
+00:05:03.040 --> 00:05:05.560
+doesn't care as long as it matches.
+
+00:05:05.560 --> 00:05:10.200
+Python doesn't care. And so people
+will think pizza is just part of
+
+00:05:10.200 --> 00:05:14.560
+Python. And the answer is no.
+Pizza is just a variable name.
+
+00:05:14.560 --> 00:05:19.720
+Here's a good example of some code.
+It's four lines of code and it's
+
+00:05:19.720 --> 00:05:23.200
+got two variables,
+three variables, actually.
+
+00:05:23.200 --> 00:05:30.160
+And they're perfectly legitimate
+variables. X1, Q3, Z9, A, H, D and X1,
+
+00:05:30.160 --> 00:05:33.720
+Q3, Z9, A, F, D.
+
+00:05:33.720 --> 00:05:36.790
+And then we set that to two
+variables. Then we multiply those two
+
+00:05:36.790 --> 00:05:40.600
+together and we put them in a
+another variable called X1, Q3,
+
+00:05:40.600 --> 00:05:45.270
+P9, A, F, D. And then we print that
+last one out. So there are three
+
+00:05:45.270 --> 00:05:50.200
+variables. Now, can you figure out
+what the heck this code is doing?
+
+00:05:50.200 --> 00:05:58.160
+And the answer is I artificially
+made it painful because I just chose
+
+00:05:58.160 --> 00:06:05.440
+really bad variable names
+and they're really similar.
+
+00:06:05.440 --> 00:06:10.360
+Yeah, they're really similar. Oh,
+they're different in different places.
+
+00:06:10.360 --> 00:06:13.720
+So the second and third one,
+Z and the P are different.
+
+00:06:13.720 --> 00:06:16.190
+I would have to look at it myself
+to make sure there were actually
+
+00:06:16.190 --> 00:06:17.240
+three variable names.
+
+00:06:17.240 --> 00:06:23.120
+You say, OK, let's let's shorten
+these up. A equals 35, B equals 12.5,
+
+00:06:23.120 --> 00:06:25.400
+C equals A times B and print C.
+
+00:06:25.400 --> 00:06:29.760
+Now, it's very clear in this
+example that we can see the flow.
+
+00:06:29.760 --> 00:06:34.360
+We can see the first two variables
+are defined. The third variable C is
+
+00:06:34.360 --> 00:06:37.640
+a product of the first two
+variables and we print C.
+
+00:06:37.640 --> 00:06:43.380
+So we see this is really much easier
+than the first, because now you
+
+00:06:43.380 --> 00:06:46.960
+can just grok that,
+you know, C equals A times B.
+
+00:06:46.960 --> 00:06:52.800
+Oh, yeah. And then print C. But think
+of it this way. Hours equals 35,
+
+00:06:52.800 --> 00:06:57.080
+rate equals 12.5, pay equals
+hours times rate, print pay.
+
+00:06:57.080 --> 00:07:00.640
+Now, you know exactly
+what I mean by this code.
+
+00:07:00.640 --> 00:07:04.390
+But like I said, beginning students
+often get confused when I come up
+
+00:07:04.390 --> 00:07:09.280
+with these best variable names
+because you think, is pay in Python?
+
+00:07:09.280 --> 00:07:13.980
+And if I'm computing pay, do I have
+to name it pay? And the answer is
+
+00:07:13.980 --> 00:07:18.040
+no, you just have to pick a
+variable and be consistent.
+
+00:07:18.040 --> 00:07:23.820
+And we tend to use the most mnemonic
+names. So you'll notice when I'm
+
+00:07:23.820 --> 00:07:28.720
+giving you code examples in the
+beginning of this class that.
+
+00:07:28.720 --> 00:07:33.480
+Sometimes I give you good variables
+and sometimes I give you extremely
+
+00:07:33.480 --> 00:07:38.200
+bad variables just to
+emphasize in the few chapters.
+
+00:07:38.200 --> 00:07:43.210
+That the name of a variable is
+an arbitrary choice that we as
+
+00:07:43.210 --> 00:07:45.880
+programmers get to choose.
+
+00:07:45.880 --> 00:07:50.080
+So sentences are lines, right?
+So each Python line does something.
+
+00:07:50.080 --> 00:07:54.870
+And so this X equals two is an
+assignment statement. X is a variable,
+
+00:07:54.870 --> 00:07:58.120
+equals is an operator
+and two is a constant.
+
+00:07:58.120 --> 00:08:02.130
+X equals X plus two. Well, on the on
+the right side of this, there's an
+
+00:08:02.130 --> 00:08:03.280
+expression called X plus two,
+
+00:08:03.280 --> 00:08:06.900
+which is evaluated and it pulls out
+the old value of X, adds two to it
+
+00:08:06.900 --> 00:08:09.960
+and then takes the four
+and sticks it back into X.
+
+00:08:09.960 --> 00:08:15.700
+But that's like a line print, the
+print function with the parameter X
+
+00:08:15.700 --> 00:08:18.400
+as a side effect of printing it out.
+
+00:08:18.400 --> 00:08:24.180
+And you see comments, the beauty of
+comments is anything after the hash
+
+00:08:24.180 --> 00:08:30.760
+hash, the pound sign, the hash,
+we'll call it hash, I guess.
+
+00:08:30.760 --> 00:08:35.160
+Anything after that is just ignored
+from a Python's perspective.
+
+00:08:35.160 --> 00:08:40.320
+So now assignment statements have a
+way. And again, I mentioned people
+
+00:08:40.320 --> 00:08:43.200
+who have algebra get a little
+confused when they say X equals X plus
+
+00:08:43.200 --> 00:08:43.520
+one.
+
+00:08:43.520 --> 00:08:49.720
+That's kind of that doesn't work in
+algebra. But we can do it in Python.
+
+00:08:49.720 --> 00:08:54.970
+We can say X equals three point nine
+times X times open print one minus
+
+00:08:54.970 --> 00:08:56.360
+X close print.
+
+00:08:56.360 --> 00:09:00.670
+And the key thing is, is the right
+hand side is fully evaluated before
+
+00:09:00.670 --> 00:09:03.200
+the left hand side is accomplished.
+
+00:09:03.200 --> 00:09:06.610
+So if we take a look at this, you
+can think of it as before it runs the
+
+00:09:06.610 --> 00:09:12.840
+assignment statement, it pulls out
+the old value of X zero point six.
+
+00:09:12.840 --> 00:09:17.560
+And then begins to compute the
+computation with the zero point six.
+
+00:09:17.560 --> 00:09:22.320
+So it's like one minus six is zero
+point four and zero point six.
+
+00:09:22.320 --> 00:09:26.410
+And it does the multiplication and
+then it computes zero point nine
+
+00:09:26.410 --> 00:09:30.720
+three six as the result of the
+right hand side of this expression.
+
+00:09:30.720 --> 00:09:35.340
+And then it stores the nine three
+zero point nine three six in the
+
+00:09:35.340 --> 00:09:38.560
+variable X, in a sense,
+overriding it.
+
+00:09:38.560 --> 00:09:42.460
+So up next, we're going to talk more
+about how expressions work and get
+
+00:09:42.460 --> 00:09:45.920
+in some more details of operators
+and other aspects of Python.
